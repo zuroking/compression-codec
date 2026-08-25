@@ -1,0 +1,4203 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<inventory>
+  <item id="00000" sku="SKU-000-00000" stock="0">
+    <name>Widget 0000</name>
+    <warehouse>WH-00</warehouse>
+    <price currency="USD">0.00</price>
+    <updated>2026-01-01</updated>
+  </item>
+  <item id="00001" sku="SKU-001-00001" stock="37">
+    <name>Widget 0013</name>
+    <warehouse>WH-01</warehouse>
+    <price currency="USD">0.89</price>
+    <updated>2026-02-02</updated>
+  </item>
+  <item id="00002" sku="SKU-002-00002" stock="74">
+    <name>Widget 0026</name>
+    <warehouse>WH-02</warehouse>
+    <price currency="USD">1.78</price>
+    <updated>2026-03-03</updated>
+  </item>
+  <item id="00003" sku="SKU-003-00003" stock="111">
+    <name>Widget 0039</name>
+    <warehouse>WH-03</warehouse>
+    <price currency="USD">2.67</price>
+    <updated>2026-04-04</updated>
+  </item>
+  <item id="00004" sku="SKU-004-00004" stock="148">
+    <name>Widget 0052</name>
+    <warehouse>WH-04</warehouse>
+    <price currency="USD">3.56</price>
+    <updated>2026-05-05</updated>
+  </item>
+  <item id="00005" sku="SKU-005-00005" stock="185">
+    <name>Widget 0065</name>
+    <warehouse>WH-05</warehouse>
+    <price currency="USD">4.45</price>
+    <updated>2026-06-06</updated>
+  </item>
+  <item id="00006" sku="SKU-006-00006" stock="222">
+    <name>Widget 0078</name>
+    <warehouse>WH-06</warehouse>
+    <price currency="USD">5.34</price>
+    <updated>2026-01-07</updated>
+  </item>
+  <item id="00007" sku="SKU-007-00007" stock="259">
+    <name>Widget 0091</name>
+    <warehouse>WH-07</warehouse>
+    <price currency="USD">6.23</price>
+    <updated>2026-02-08</updated>
+  </item>
+  <item id="00008" sku="SKU-008-00008" stock="296">
+    <name>Widget 0104</name>
+    <warehouse>WH-08</warehouse>
+    <price currency="USD">7.12</price>
+    <updated>2026-03-09</updated>
+  </item>
+  <item id="00009" sku="SKU-009-00009" stock="333">
+    <name>Widget 0117</name>
+    <warehouse>WH-09</warehouse>
+    <price currency="USD">8.01</price>
+    <updated>2026-04-10</updated>
+  </item>
+  <item id="00010" sku="SKU-010-00010" stock="370">
+    <name>Widget 0130</name>
+    <warehouse>WH-10</warehouse>
+    <price currency="USD">8.90</price>
+    <updated>2026-05-11</updated>
+  </item>
+  <item id="00011" sku="SKU-011-00011" stock="407">
+    <name>Widget 0143</name>
+    <warehouse>WH-00</warehouse>
+    <price currency="USD">9.79</price>
+    <updated>2026-06-12</updated>
+  </item>
+  <item id="00012" sku="SKU-012-00012" stock="444">
+    <name>Widget 0156</name>
+    <warehouse>WH-01</warehouse>
+    <price currency="USD">10.68</price>
+    <updated>2026-01-13</updated>
+  </item>
+  <item id="00013" sku="SKU-013-00013" stock="481">
+    <name>Widget 0169</name>
+    <warehouse>WH-02</warehouse>
+    <price currency="USD">11.57</price>
+    <updated>2026-02-14</updated>
+  </item>
+  <item id="00014" sku="SKU-014-00014" stock="18">
+    <name>Widget 0182</name>
+    <warehouse>WH-03</warehouse>
+    <price currency="USD">12.46</price>
+    <updated>2026-03-15</updated>
+  </item>
+  <item id="00015" sku="SKU-015-00015" stock="55">
+    <name>Widget 0195</name>
+    <warehouse>WH-04</warehouse>
+    <price currency="USD">13.35</price>
+    <updated>2026-04-16</updated>
+  </item>
+  <item id="00016" sku="SKU-016-00016" stock="92">
+    <name>Widget 0208</name>
+    <warehouse>WH-05</warehouse>
+    <price currency="USD">14.24</price>
+    <updated>2026-05-17</updated>
+  </item>
+  <item id="00017" sku="SKU-017-00017" stock="129">
+    <name>Widget 0221</name>
+    <warehouse>WH-06</warehouse>
+    <price currency="USD">15.13</price>
+    <updated>2026-06-18</updated>
+  </item>
+  <item id="00018" sku="SKU-018-00018" stock="166">
+    <name>Widget 0234</name>
+    <warehouse>WH-07</warehouse>
+    <price currency="USD">16.02</price>
+    <updated>2026-01-19</updated>
+  </item>
+  <item id="00019" sku="SKU-019-00019" stock="203">
+    <name>Widget 0247</name>
+    <warehouse>WH-08</warehouse>
+    <price currency="USD">16.91</price>
+    <updated>2026-02-20</updated>
+  </item>
+  <item id="00020" sku="SKU-020-00020" stock="240">
+    <name>Widget 0260</name>
+    <warehouse>WH-09</warehouse>
+    <price currency="USD">17.80</price>
+    <updated>2026-03-21</updated>
+  </item>
+  <item id="00021" sku="SKU-021-00021" stock="277">
+    <name>Widget 0273</name>
+    <warehouse>WH-10</warehouse>
+    <price currency="USD">18.69</price>
+    <updated>2026-04-22</updated>
+  </item>
+  <item id="00022" sku="SKU-022-00022" stock="314">
+    <name>Widget 0286</name>
+    <warehouse>WH-00</warehouse>
+    <price currency="USD">19.58</price>
+    <updated>2026-05-23</updated>
+  </item>
+  <item id="00023" sku="SKU-023-00023" stock="351">
+    <name>Widget 0299</name>
+    <warehouse>WH-01</warehouse>
+    <price currency="USD">20.47</price>
+    <updated>2026-06-24</updated>
+  </item>
+  <item id="00024" sku="SKU-024-00024" stock="388">
+    <name>Widget 0312</name>
+    <warehouse>WH-02</warehouse>
+    <price currency="USD">21.36</price>
+    <updated>2026-01-25</updated>
+  </item>
+  <item id="00025" sku="SKU-025-00025" stock="425">
+    <name>Widget 0325</name>
+    <warehouse>WH-03</warehouse>
+    <price currency="USD">22.25</price>
+    <updated>2026-02-26</updated>
+  </item>
+  <item id="00026" sku="SKU-026-00026" stock="462">
+    <name>Widget 0338</name>
+    <warehouse>WH-04</warehouse>
+    <price currency="USD">23.14</price>
+    <updated>2026-03-27</updated>
+  </item>
+  <item id="00027" sku="SKU-027-00027" stock="499">
+    <name>Widget 0351</name>
+    <warehouse>WH-05</warehouse>
+    <price currency="USD">24.03</price>
+    <updated>2026-04-28</updated>
+  </item>
+  <item id="00028" sku="SKU-028-00028" stock="36">
+    <name>Widget 0364</name>
+    <warehouse>WH-06</warehouse>
+    <price currency="USD">24.92</price>
+    <updated>2026-05-01</updated>
+  </item>
+  <item id="00029" sku="SKU-029-00029" stock="73">
+    <name>Widget 0377</name>
+    <warehouse>WH-07</warehouse>
+    <price currency="USD">25.81</price>
+    <updated>2026-06-02</updated>
+  </item>
+  <item id="00030" sku="SKU-030-00030" stock="110">
+    <name>Widget 0390</name>
+    <warehouse>WH-08</warehouse>
+    <price currency="USD">26.70</price>
+    <updated>2026-01-03</updated>
+  </item>
+  <item id="00031" sku="SKU-031-00031" stock="147">
+    <name>Widget 0403</name>
+    <warehouse>WH-09</warehouse>
+    <price currency="USD">27.59</price>
+    <updated>2026-02-04</updated>
+  </item>
+  <item id="00032" sku="SKU-032-00032" stock="184">
+    <name>Widget 0416</name>
+    <warehouse>WH-10</warehouse>
+    <price currency="USD">28.48</price>
+    <updated>2026-03-05</updated>
+  </item>
+  <item id="00033" sku="SKU-033-00033" stock="221">
+    <name>Widget 0429</name>
+    <warehouse>WH-00</warehouse>
+    <price currency="USD">29.37</price>
+    <updated>2026-04-06</updated>
+  </item>
+  <item id="00034" sku="SKU-034-00034" stock="258">
+    <name>Widget 0442</name>
+    <warehouse>WH-01</warehouse>
+    <price currency="USD">30.26</price>
+    <updated>2026-05-07</updated>
+  </item>
+  <item id="00035" sku="SKU-035-00035" stock="295">
+    <name>Widget 0455</name>
+    <warehouse>WH-02</warehouse>
+    <price currency="USD">31.15</price>
+    <updated>2026-06-08</updated>
+  </item>
+  <item id="00036" sku="SKU-036-00036" stock="332">
+    <name>Widget 0468</name>
+    <warehouse>WH-03</warehouse>
+    <price currency="USD">32.04</price>
+    <updated>2026-01-09</updated>
+  </item>
+  <item id="00037" sku="SKU-037-00037" stock="369">
+    <name>Widget 0481</name>
+    <warehouse>WH-04</warehouse>
+    <price currency="USD">32.93</price>
+    <updated>2026-02-10</updated>
+  </item>
+  <item id="00038" sku="SKU-038-00038" stock="406">
+    <name>Widget 0494</name>
+    <warehouse>WH-05</warehouse>
+    <price currency="USD">33.82</price>
+    <updated>2026-03-11</updated>
+  </item>
+  <item id="00039" sku="SKU-039-00039" stock="443">
+    <name>Widget 0507</name>
+    <warehouse>WH-06</warehouse>
+    <price currency="USD">34.71</price>
+    <updated>2026-04-12</updated>
+  </item>
+  <item id="00040" sku="SKU-040-00040" stock="480">
+    <name>Widget 0520</name>
+    <warehouse>WH-07</warehouse>
+    <price currency="USD">35.60</price>
+    <updated>2026-05-13</updated>
+  </item>
+  <item id="00041" sku="SKU-041-00041" stock="17">
+    <name>Widget 0533</name>
+    <warehouse>WH-08</warehouse>
+    <price currency="USD">36.49</price>
+    <updated>2026-06-14</updated>
+  </item>
+  <item id="00042" sku="SKU-042-00042" stock="54">
+    <name>Widget 0546</name>
+    <warehouse>WH-09</warehouse>
+    <price currency="USD">37.38</price>
+    <updated>2026-01-15</updated>
+  </item>
+  <item id="00043" sku="SKU-043-00043" stock="91">
+    <name>Widget 0559</name>
+    <warehouse>WH-10</warehouse>
+    <price currency="USD">38.27</price>
+    <updated>2026-02-16</updated>
+  </item>
+  <item id="00044" sku="SKU-044-00044" stock="128">
+    <name>Widget 0572</name>
+    <warehouse>WH-00</warehouse>
+    <price currency="USD">39.16</price>
+    <updated>2026-03-17</updated>
+  </item>
+  <item id="00045" sku="SKU-045-00045" stock="165">
+    <name>Widget 0585</name>
+    <warehouse>WH-01</warehouse>
+    <price currency="USD">40.05</price>
+    <updated>2026-04-18</updated>
+  </item>
+  <item id="00046" sku="SKU-046-00046" stock="202">
+    <name>Widget 0598</name>
+    <warehouse>WH-02</warehouse>
+    <price currency="USD">40.94</price>
+    <updated>2026-05-19</updated>
+  </item>
+  <item id="00047" sku="SKU-047-00047" stock="239">
+    <name>Widget 0611</name>
+    <warehouse>WH-03</warehouse>
+    <price currency="USD">41.83</price>
+    <updated>2026-06-20</updated>
+  </item>
+  <item id="00048" sku="SKU-048-00048" stock="276">
+    <name>Widget 0624</name>
+    <warehouse>WH-04</warehouse>
+    <price currency="USD">42.72</price>
+    <updated>2026-01-21</updated>
+  </item>
+  <item id="00049" sku="SKU-049-00049" stock="313">
+    <name>Widget 0637</name>
+    <warehouse>WH-05</warehouse>
+    <price currency="USD">43.61</price>
+    <updated>2026-02-22</updated>
+  </item>
+  <item id="00050" sku="SKU-050-00050" stock="350">
+    <name>Widget 0650</name>
+    <warehouse>WH-06</warehouse>
+    <price currency="USD">44.50</price>
+    <updated>2026-03-23</updated>
+  </item>
+  <item id="00051" sku="SKU-051-00051" stock="387">
+    <name>Widget 0663</name>
+    <warehouse>WH-07</warehouse>
+    <price currency="USD">45.39</price>
+    <updated>2026-04-24</updated>
+  </item>
+  <item id="00052" sku="SKU-052-00052" stock="424">
+    <name>Widget 0676</name>
+    <warehouse>WH-08</warehouse>
+    <price currency="USD">46.28</price>
+    <updated>2026-05-25</updated>
+  </item>
+  <item id="00053" sku="SKU-053-00053" stock="461">
+    <name>Widget 0689</name>
+    <warehouse>WH-09</warehouse>
+    <price currency="USD">47.17</price>
+    <updated>2026-06-26</updated>
+  </item>
+  <item id="00054" sku="SKU-054-00054" stock="498">
+    <name>Widget 0702</name>
+    <warehouse>WH-10</warehouse>
+    <price currency="USD">48.06</price>
+    <updated>2026-01-27</updated>
+  </item>
+  <item id="00055" sku="SKU-055-00055" stock="35">
+    <name>Widget 0715</name>
+    <warehouse>WH-00</warehouse>
+    <price currency="USD">48.95</price>
+    <updated>2026-02-28</updated>
+  </item>
+  <item id="00056" sku="SKU-056-00056" stock="72">
+    <name>Widget 0728</name>
+    <warehouse>WH-01</warehouse>
+    <price currency="USD">49.84</price>
+    <updated>2026-03-01</updated>
+  </item>
+  <item id="00057" sku="SKU-057-00057" stock="109">
+    <name>Widget 0741</name>
+    <warehouse>WH-02</warehouse>
+    <price currency="USD">50.73</price>
+    <updated>2026-04-02</updated>
+  </item>
+  <item id="00058" sku="SKU-058-00058" stock="146">
+    <name>Widget 0754</name>
+    <warehouse>WH-03</warehouse>
+    <price currency="USD">51.62</price>
+    <updated>2026-05-03</updated>
+  </item>
+  <item id="00059" sku="SKU-059-00059" stock="183">
+    <name>Widget 0767</name>
+    <warehouse>WH-04</warehouse>
+    <price currency="USD">52.51</price>
+    <updated>2026-06-04</updated>
+  </item>
+  <item id="00060" sku="SKU-060-00060" stock="220">
+    <name>Widget 0780</name>
+    <warehouse>WH-05</warehouse>
+    <price currency="USD">53.40</price>
+    <updated>2026-01-05</updated>
+  </item>
+  <item id="00061" sku="SKU-061-00061" stock="257">
+    <name>Widget 0793</name>
+    <warehouse>WH-06</warehouse>
+    <price currency="USD">54.29</price>
+    <updated>2026-02-06</updated>
+  </item>
+  <item id="00062" sku="SKU-062-00062" stock="294">
+    <name>Widget 0806</name>
+    <warehouse>WH-07</warehouse>
+    <price currency="USD">55.18</price>
+    <updated>2026-03-07</updated>
+  </item>
+  <item id="00063" sku="SKU-063-00063" stock="331">
+    <name>Widget 0819</name>
+    <warehouse>WH-08</warehouse>
+    <price currency="USD">56.07</price>
+    <updated>2026-04-08</updated>
+  </item>
+  <item id="00064" sku="SKU-064-00064" stock="368">
+    <name>Widget 0832</name>
+    <warehouse>WH-09</warehouse>
+    <price currency="USD">56.96</price>
+    <updated>2026-05-09</updated>
+  </item>
+  <item id="00065" sku="SKU-065-00065" stock="405">
+    <name>Widget 0845</name>
+    <warehouse>WH-10</warehouse>
+    <price currency="USD">57.85</price>
+    <updated>2026-06-10</updated>
+  </item>
+  <item id="00066" sku="SKU-066-00066" stock="442">
+    <name>Widget 0858</name>
+    <warehouse>WH-00</warehouse>
+    <price currency="USD">58.74</price>
+    <updated>2026-01-11</updated>
+  </item>
+  <item id="00067" sku="SKU-067-00067" stock="479">
+    <name>Widget 0871</name>
+    <warehouse>WH-01</warehouse>
+    <price currency="USD">59.63</price>
+    <updated>2026-02-12</updated>
+  </item>
+  <item id="00068" sku="SKU-068-00068" stock="16">
+    <name>Widget 0884</name>
+    <warehouse>WH-02</warehouse>
+    <price currency="USD">60.52</price>
+    <updated>2026-03-13</updated>
+  </item>
+  <item id="00069" sku="SKU-069-00069" stock="53">
+    <name>Widget 0897</name>
+    <warehouse>WH-03</warehouse>
+    <price currency="USD">61.41</price>
+    <updated>2026-04-14</updated>
+  </item>
+  <item id="00070" sku="SKU-070-00070" stock="90">
+    <name>Widget 0910</name>
+    <warehouse>WH-04</warehouse>
+    <price currency="USD">62.30</price>
+    <updated>2026-05-15</updated>
+  </item>
+  <item id="00071" sku="SKU-071-00071" stock="127">
+    <name>Widget 0923</name>
+    <warehouse>WH-05</warehouse>
+    <price currency="USD">63.19</price>
+    <updated>2026-06-16</updated>
+  </item>
+  <item id="00072" sku="SKU-072-00072" stock="164">
+    <name>Widget 0936</name>
+    <warehouse>WH-06</warehouse>
+    <price currency="USD">64.08</price>
+    <updated>2026-01-17</updated>
+  </item>
+  <item id="00073" sku="SKU-073-00073" stock="201">
+    <name>Widget 0949</name>
+    <warehouse>WH-07</warehouse>
+    <price currency="USD">64.97</price>
+    <updated>2026-02-18</updated>
+  </item>
+  <item id="00074" sku="SKU-074-00074" stock="238">
+    <name>Widget 0962</name>
+    <warehouse>WH-08</warehouse>
+    <price currency="USD">65.86</price>
+    <updated>2026-03-19</updated>
+  </item>
+  <item id="00075" sku="SKU-075-00075" stock="275">
+    <name>Widget 0975</name>
+    <warehouse>WH-09</warehouse>
+    <price currency="USD">66.75</price>
+    <updated>2026-04-20</updated>
+  </item>
+  <item id="00076" sku="SKU-076-00076" stock="312">
+    <name>Widget 0988</name>
+    <warehouse>WH-10</warehouse>
+    <price currency="USD">67.64</price>
+    <updated>2026-05-21</updated>
+  </item>
+  <item id="00077" sku="SKU-077-00077" stock="349">
+    <name>Widget 0004</name>
+    <warehouse>WH-00</warehouse>
+    <price currency="USD">68.53</price>
+    <updated>2026-06-22</updated>
+  </item>
+  <item id="00078" sku="SKU-078-00078" stock="386">
+    <name>Widget 0017</name>
+    <warehouse>WH-01</warehouse>
+    <price currency="USD">69.42</price>
+    <updated>2026-01-23</updated>
+  </item>
+  <item id="00079" sku="SKU-079-00079" stock="423">
+    <name>Widget 0030</name>
+    <warehouse>WH-02</warehouse>
+    <price currency="USD">70.31</price>
+    <updated>2026-02-24</updated>
+  </item>
+  <item id="00080" sku="SKU-080-00080" stock="460">
+    <name>Widget 0043</name>
+    <warehouse>WH-03</warehouse>
+    <price currency="USD">71.20</price>
+    <updated>2026-03-25</updated>
+  </item>
+  <item id="00081" sku="SKU-081-00081" stock="497">
+    <name>Widget 0056</name>
+    <warehouse>WH-04</warehouse>
+    <price currency="USD">72.09</price>
+    <updated>2026-04-26</updated>
+  </item>
+  <item id="00082" sku="SKU-082-00082" stock="34">
+    <name>Widget 0069</name>
+    <warehouse>WH-05</warehouse>
+    <price currency="USD">72.98</price>
+    <updated>2026-05-27</updated>
+  </item>
+  <item id="00083" sku="SKU-083-00083" stock="71">
+    <name>Widget 0082</name>
+    <warehouse>WH-06</warehouse>
+    <price currency="USD">73.87</price>
+    <updated>2026-06-28</updated>
+  </item>
+  <item id="00084" sku="SKU-084-00084" stock="108">
+    <name>Widget 0095</name>
+    <warehouse>WH-07</warehouse>
+    <price currency="USD">74.76</price>
+    <updated>2026-01-01</updated>
+  </item>
+  <item id="00085" sku="SKU-085-00085" stock="145">
+    <name>Widget 0108</name>
+    <warehouse>WH-08</warehouse>
+    <price currency="USD">75.65</price>
+    <updated>2026-02-02</updated>
+  </item>
+  <item id="00086" sku="SKU-086-00086" stock="182">
+    <name>Widget 0121</name>
+    <warehouse>WH-09</warehouse>
+    <price currency="USD">76.54</price>
+    <updated>2026-03-03</updated>
+  </item>
+  <item id="00087" sku="SKU-087-00087" stock="219">
+    <name>Widget 0134</name>
+    <warehouse>WH-10</warehouse>
+    <price currency="USD">77.43</price>
+    <updated>2026-04-04</updated>
+  </item>
+  <item id="00088" sku="SKU-088-00088" stock="256">
+    <name>Widget 0147</name>
+    <warehouse>WH-00</warehouse>
+    <price currency="USD">78.32</price>
+    <updated>2026-05-05</updated>
+  </item>
+  <item id="00089" sku="SKU-089-00089" stock="293">
+    <name>Widget 0160</name>
+    <warehouse>WH-01</warehouse>
+    <price currency="USD">79.21</price>
+    <updated>2026-06-06</updated>
+  </item>
+  <item id="00090" sku="SKU-090-00090" stock="330">
+    <name>Widget 0173</name>
+    <warehouse>WH-02</warehouse>
+    <price currency="USD">80.10</price>
+    <updated>2026-01-07</updated>
+  </item>
+  <item id="00091" sku="SKU-091-00091" stock="367">
+    <name>Widget 0186</name>
+    <warehouse>WH-03</warehouse>
+    <price currency="USD">80.99</price>
+    <updated>2026-02-08</updated>
+  </item>
+  <item id="00092" sku="SKU-092-00092" stock="404">
+    <name>Widget 0199</name>
+    <warehouse>WH-04</warehouse>
+    <price currency="USD">81.88</price>
+    <updated>2026-03-09</updated>
+  </item>
+  <item id="00093" sku="SKU-093-00093" stock="441">
+    <name>Widget 0212</name>
+    <warehouse>WH-05</warehouse>
+    <price currency="USD">82.77</price>
+    <updated>2026-04-10</updated>
+  </item>
+  <item id="00094" sku="SKU-094-00094" stock="478">
+    <name>Widget 0225</name>
+    <warehouse>WH-06</warehouse>
+    <price currency="USD">83.66</price>
+    <updated>2026-05-11</updated>
+  </item>
+  <item id="00095" sku="SKU-095-00095" stock="15">
+    <name>Widget 0238</name>
+    <warehouse>WH-07</warehouse>
+    <price currency="USD">84.55</price>
+    <updated>2026-06-12</updated>
+  </item>
+  <item id="00096" sku="SKU-096-00096" stock="52">
+    <name>Widget 0251</name>
+    <warehouse>WH-08</warehouse>
+    <price currency="USD">85.44</price>
+    <updated>2026-01-13</updated>
+  </item>
+  <item id="00097" sku="SKU-000-00097" stock="89">
+    <name>Widget 0264</name>
+    <warehouse>WH-09</warehouse>
+    <price currency="USD">86.33</price>
+    <updated>2026-02-14</updated>
+  </item>
+  <item id="00098" sku="SKU-001-00098" stock="126">
+    <name>Widget 0277</name>
+    <warehouse>WH-10</warehouse>
+    <price currency="USD">87.22</price>
+    <updated>2026-03-15</updated>
+  </item>
+  <item id="00099" sku="SKU-002-00099" stock="163">
+    <name>Widget 0290</name>
+    <warehouse>WH-00</warehouse>
+    <price currency="USD">88.11</price>
+    <updated>2026-04-16</updated>
+  </item>
+  <item id="00100" sku="SKU-003-00100" stock="200">
+    <name>Widget 0303</name>
+    <warehouse>WH-01</warehouse>
+    <price currency="USD">89.00</price>
+    <updated>2026-05-17</updated>
+  </item>
+  <item id="00101" sku="SKU-004-00101" stock="237">
+    <name>Widget 0316</name>
+    <warehouse>WH-02</warehouse>
+    <price currency="USD">89.89</price>
+    <updated>2026-06-18</updated>
+  </item>
+  <item id="00102" sku="SKU-005-00102" stock="274">
+    <name>Widget 0329</name>
+    <warehouse>WH-03</warehouse>
+    <price currency="USD">90.78</price>
+    <updated>2026-01-19</updated>
+  </item>
+  <item id="00103" sku="SKU-006-00103" stock="311">
+    <name>Widget 0342</name>
+    <warehouse>WH-04</warehouse>
+    <price currency="USD">91.67</price>
+    <updated>2026-02-20</updated>
+  </item>
+  <item id="00104" sku="SKU-007-00104" stock="348">
+    <name>Widget 0355</name>
+    <warehouse>WH-05</warehouse>
+    <price currency="USD">92.56</price>
+    <updated>2026-03-21</updated>
+  </item>
+  <item id="00105" sku="SKU-008-00105" stock="385">
+    <name>Widget 0368</name>
+    <warehouse>WH-06</warehouse>
+    <price currency="USD">93.45</price>
+    <updated>2026-04-22</updated>
+  </item>
+  <item id="00106" sku="SKU-009-00106" stock="422">
+    <name>Widget 0381</name>
+    <warehouse>WH-07</warehouse>
+    <price currency="USD">94.34</price>
+    <updated>2026-05-23</updated>
+  </item>
+  <item id="00107" sku="SKU-010-00107" stock="459">
+    <name>Widget 0394</name>
+    <warehouse>WH-08</warehouse>
+    <price currency="USD">95.23</price>
+    <updated>2026-06-24</updated>
+  </item>
+  <item id="00108" sku="SKU-011-00108" stock="496">
+    <name>Widget 0407</name>
+    <warehouse>WH-09</warehouse>
+    <price currency="USD">96.12</price>
+    <updated>2026-01-25</updated>
+  </item>
+  <item id="00109" sku="SKU-012-00109" stock="33">
+    <name>Widget 0420</name>
+    <warehouse>WH-10</warehouse>
+    <price currency="USD">97.01</price>
+    <updated>2026-02-26</updated>
+  </item>
+  <item id="00110" sku="SKU-013-00110" stock="70">
+    <name>Widget 0433</name>
+    <warehouse>WH-00</warehouse>
+    <price currency="USD">97.90</price>
+    <updated>2026-03-27</updated>
+  </item>
+  <item id="00111" sku="SKU-014-00111" stock="107">
+    <name>Widget 0446</name>
+    <warehouse>WH-01</warehouse>
+    <price currency="USD">98.79</price>
+    <updated>2026-04-28</updated>
+  </item>
+  <item id="00112" sku="SKU-015-00112" stock="144">
+    <name>Widget 0459</name>
+    <warehouse>WH-02</warehouse>
+    <price currency="USD">99.68</price>
+    <updated>2026-05-01</updated>
+  </item>
+  <item id="00113" sku="SKU-016-00113" stock="181">
+    <name>Widget 0472</name>
+    <warehouse>WH-03</warehouse>
+    <price currency="USD">100.57</price>
+    <updated>2026-06-02</updated>
+  </item>
+  <item id="00114" sku="SKU-017-00114" stock="218">
+    <name>Widget 0485</name>
+    <warehouse>WH-04</warehouse>
+    <price currency="USD">101.46</price>
+    <updated>2026-01-03</updated>
+  </item>
+  <item id="00115" sku="SKU-018-00115" stock="255">
+    <name>Widget 0498</name>
+    <warehouse>WH-05</warehouse>
+    <price currency="USD">102.35</price>
+    <updated>2026-02-04</updated>
+  </item>
+  <item id="00116" sku="SKU-019-00116" stock="292">
+    <name>Widget 0511</name>
+    <warehouse>WH-06</warehouse>
+    <price currency="USD">103.24</price>
+    <updated>2026-03-05</updated>
+  </item>
+  <item id="00117" sku="SKU-020-00117" stock="329">
+    <name>Widget 0524</name>
+    <warehouse>WH-07</warehouse>
+    <price currency="USD">104.13</price>
+    <updated>2026-04-06</updated>
+  </item>
+  <item id="00118" sku="SKU-021-00118" stock="366">
+    <name>Widget 0537</name>
+    <warehouse>WH-08</warehouse>
+    <price currency="USD">105.02</price>
+    <updated>2026-05-07</updated>
+  </item>
+  <item id="00119" sku="SKU-022-00119" stock="403">
+    <name>Widget 0550</name>
+    <warehouse>WH-09</warehouse>
+    <price currency="USD">105.91</price>
+    <updated>2026-06-08</updated>
+  </item>
+  <item id="00120" sku="SKU-023-00120" stock="440">
+    <name>Widget 0563</name>
+    <warehouse>WH-10</warehouse>
+    <price currency="USD">106.80</price>
+    <updated>2026-01-09</updated>
+  </item>
+  <item id="00121" sku="SKU-024-00121" stock="477">
+    <name>Widget 0576</name>
+    <warehouse>WH-00</warehouse>
+    <price currency="USD">107.69</price>
+    <updated>2026-02-10</updated>
+  </item>
+  <item id="00122" sku="SKU-025-00122" stock="14">
+    <name>Widget 0589</name>
+    <warehouse>WH-01</warehouse>
+    <price currency="USD">108.58</price>
+    <updated>2026-03-11</updated>
+  </item>
+  <item id="00123" sku="SKU-026-00123" stock="51">
+    <name>Widget 0602</name>
+    <warehouse>WH-02</warehouse>
+    <price currency="USD">109.47</price>
+    <updated>2026-04-12</updated>
+  </item>
+  <item id="00124" sku="SKU-027-00124" stock="88">
+    <name>Widget 0615</name>
+    <warehouse>WH-03</warehouse>
+    <price currency="USD">110.36</price>
+    <updated>2026-05-13</updated>
+  </item>
+  <item id="00125" sku="SKU-028-00125" stock="125">
+    <name>Widget 0628</name>
+    <warehouse>WH-04</warehouse>
+    <price currency="USD">111.25</price>
+    <updated>2026-06-14</updated>
+  </item>
+  <item id="00126" sku="SKU-029-00126" stock="162">
+    <name>Widget 0641</name>
+    <warehouse>WH-05</warehouse>
+    <price currency="USD">112.14</price>
+    <updated>2026-01-15</updated>
+  </item>
+  <item id="00127" sku="SKU-030-00127" stock="199">
+    <name>Widget 0654</name>
+    <warehouse>WH-06</warehouse>
+    <price currency="USD">113.03</price>
+    <updated>2026-02-16</updated>
+  </item>
+  <item id="00128" sku="SKU-031-00128" stock="236">
+    <name>Widget 0667</name>
+    <warehouse>WH-07</warehouse>
+    <price currency="USD">113.92</price>
+    <updated>2026-03-17</updated>
+  </item>
+  <item id="00129" sku="SKU-032-00129" stock="273">
+    <name>Widget 0680</name>
+    <warehouse>WH-08</warehouse>
+    <price currency="USD">114.81</price>
+    <updated>2026-04-18</updated>
+  </item>
+  <item id="00130" sku="SKU-033-00130" stock="310">
+    <name>Widget 0693</name>
+    <warehouse>WH-09</warehouse>
+    <price currency="USD">115.70</price>
+    <updated>2026-05-19</updated>
+  </item>
+  <item id="00131" sku="SKU-034-00131" stock="347">
+    <name>Widget 0706</name>
+    <warehouse>WH-10</warehouse>
+    <price currency="USD">116.59</price>
+    <updated>2026-06-20</updated>
+  </item>
+  <item id="00132" sku="SKU-035-00132" stock="384">
+    <name>Widget 0719</name>
+    <warehouse>WH-00</warehouse>
+    <price currency="USD">117.48</price>
+    <updated>2026-01-21</updated>
+  </item>
+  <item id="00133" sku="SKU-036-00133" stock="421">
+    <name>Widget 0732</name>
+    <warehouse>WH-01</warehouse>
+    <price currency="USD">118.37</price>
+    <updated>2026-02-22</updated>
+  </item>
+  <item id="00134" sku="SKU-037-00134" stock="458">
+    <name>Widget 0745</name>
+    <warehouse>WH-02</warehouse>
+    <price currency="USD">119.26</price>
+    <updated>2026-03-23</updated>
+  </item>
+  <item id="00135" sku="SKU-038-00135" stock="495">
+    <name>Widget 0758</name>
+    <warehouse>WH-03</warehouse>
+    <price currency="USD">120.15</price>
+    <updated>2026-04-24</updated>
+  </item>
+  <item id="00136" sku="SKU-039-00136" stock="32">
+    <name>Widget 0771</name>
+    <warehouse>WH-04</warehouse>
+    <price currency="USD">121.04</price>
+    <updated>2026-05-25</updated>
+  </item>
+  <item id="00137" sku="SKU-040-00137" stock="69">
+    <name>Widget 0784</name>
+    <warehouse>WH-05</warehouse>
+    <price currency="USD">121.93</price>
+    <updated>2026-06-26</updated>
+  </item>
+  <item id="00138" sku="SKU-041-00138" stock="106">
+    <name>Widget 0797</name>
+    <warehouse>WH-06</warehouse>
+    <price currency="USD">122.82</price>
+    <updated>2026-01-27</updated>
+  </item>
+  <item id="00139" sku="SKU-042-00139" stock="143">
+    <name>Widget 0810</name>
+    <warehouse>WH-07</warehouse>
+    <price currency="USD">123.71</price>
+    <updated>2026-02-28</updated>
+  </item>
+  <item id="00140" sku="SKU-043-00140" stock="180">
+    <name>Widget 0823</name>
+    <warehouse>WH-08</warehouse>
+    <price currency="USD">124.60</price>
+    <updated>2026-03-01</updated>
+  </item>
+  <item id="00141" sku="SKU-044-00141" stock="217">
+    <name>Widget 0836</name>
+    <warehouse>WH-09</warehouse>
+    <price currency="USD">125.49</price>
+    <updated>2026-04-02</updated>
+  </item>
+  <item id="00142" sku="SKU-045-00142" stock="254">
+    <name>Widget 0849</name>
+    <warehouse>WH-10</warehouse>
+    <price currency="USD">126.38</price>
+    <updated>2026-05-03</updated>
+  </item>
+  <item id="00143" sku="SKU-046-00143" stock="291">
+    <name>Widget 0862</name>
+    <warehouse>WH-00</warehouse>
+    <price currency="USD">127.27</price>
+    <updated>2026-06-04</updated>
+  </item>
+  <item id="00144" sku="SKU-047-00144" stock="328">
+    <name>Widget 0875</name>
+    <warehouse>WH-01</warehouse>
+    <price currency="USD">128.16</price>
+    <updated>2026-01-05</updated>
+  </item>
+  <item id="00145" sku="SKU-048-00145" stock="365">
+    <name>Widget 0888</name>
+    <warehouse>WH-02</warehouse>
+    <price currency="USD">129.05</price>
+    <updated>2026-02-06</updated>
+  </item>
+  <item id="00146" sku="SKU-049-00146" stock="402">
+    <name>Widget 0901</name>
+    <warehouse>WH-03</warehouse>
+    <price currency="USD">129.94</price>
+    <updated>2026-03-07</updated>
+  </item>
+  <item id="00147" sku="SKU-050-00147" stock="439">
+    <name>Widget 0914</name>
+    <warehouse>WH-04</warehouse>
+    <price currency="USD">130.83</price>
+    <updated>2026-04-08</updated>
+  </item>
+  <item id="00148" sku="SKU-051-00148" stock="476">
+    <name>Widget 0927</name>
+    <warehouse>WH-05</warehouse>
+    <price currency="USD">131.72</price>
+    <updated>2026-05-09</updated>
+  </item>
+  <item id="00149" sku="SKU-052-00149" stock="13">
+    <name>Widget 0940</name>
+    <warehouse>WH-06</warehouse>
+    <price currency="USD">132.61</price>
+    <updated>2026-06-10</updated>
+  </item>
+  <item id="00150" sku="SKU-053-00150" stock="50">
+    <name>Widget 0953</name>
+    <warehouse>WH-07</warehouse>
+    <price currency="USD">133.50</price>
+    <updated>2026-01-11</updated>
+  </item>
+  <item id="00151" sku="SKU-054-00151" stock="87">
+    <name>Widget 0966</name>
+    <warehouse>WH-08</warehouse>
+    <price currency="USD">134.39</price>
+    <updated>2026-02-12</updated>
+  </item>
+  <item id="00152" sku="SKU-055-00152" stock="124">
+    <name>Widget 0979</name>
+    <warehouse>WH-09</warehouse>
+    <price currency="USD">135.28</price>
+    <updated>2026-03-13</updated>
+  </item>
+  <item id="00153" sku="SKU-056-00153" stock="161">
+    <name>Widget 0992</name>
+    <warehouse>WH-10</warehouse>
+    <price currency="USD">136.17</price>
+    <updated>2026-04-14</updated>
+  </item>
+  <item id="00154" sku="SKU-057-00154" stock="198">
+    <name>Widget 0008</name>
+    <warehouse>WH-00</warehouse>
+    <price currency="USD">137.06</price>
+    <updated>2026-05-15</updated>
+  </item>
+  <item id="00155" sku="SKU-058-00155" stock="235">
+    <name>Widget 0021</name>
+    <warehouse>WH-01</warehouse>
+    <price currency="USD">137.95</price>
+    <updated>2026-06-16</updated>
+  </item>
+  <item id="00156" sku="SKU-059-00156" stock="272">
+    <name>Widget 0034</name>
+    <warehouse>WH-02</warehouse>
+    <price currency="USD">138.84</price>
+    <updated>2026-01-17</updated>
+  </item>
+  <item id="00157" sku="SKU-060-00157" stock="309">
+    <name>Widget 0047</name>
+    <warehouse>WH-03</warehouse>
+    <price currency="USD">139.73</price>
+    <updated>2026-02-18</updated>
+  </item>
+  <item id="00158" sku="SKU-061-00158" stock="346">
+    <name>Widget 0060</name>
+    <warehouse>WH-04</warehouse>
+    <price currency="USD">140.62</price>
+    <updated>2026-03-19</updated>
+  </item>
+  <item id="00159" sku="SKU-062-00159" stock="383">
+    <name>Widget 0073</name>
+    <warehouse>WH-05</warehouse>
+    <price currency="USD">141.51</price>
+    <updated>2026-04-20</updated>
+  </item>
+  <item id="00160" sku="SKU-063-00160" stock="420">
+    <name>Widget 0086</name>
+    <warehouse>WH-06</warehouse>
+    <price currency="USD">142.40</price>
+    <updated>2026-05-21</updated>
+  </item>
+  <item id="00161" sku="SKU-064-00161" stock="457">
+    <name>Widget 0099</name>
+    <warehouse>WH-07</warehouse>
+    <price currency="USD">143.29</price>
+    <updated>2026-06-22</updated>
+  </item>
+  <item id="00162" sku="SKU-065-00162" stock="494">
+    <name>Widget 0112</name>
+    <warehouse>WH-08</warehouse>
+    <price currency="USD">144.18</price>
+    <updated>2026-01-23</updated>
+  </item>
+  <item id="00163" sku="SKU-066-00163" stock="31">
+    <name>Widget 0125</name>
+    <warehouse>WH-09</warehouse>
+    <price currency="USD">145.07</price>
+    <updated>2026-02-24</updated>
+  </item>
+  <item id="00164" sku="SKU-067-00164" stock="68">
+    <name>Widget 0138</name>
+    <warehouse>WH-10</warehouse>
+    <price currency="USD">145.96</price>
+    <updated>2026-03-25</updated>
+  </item>
+  <item id="00165" sku="SKU-068-00165" stock="105">
+    <name>Widget 0151</name>
+    <warehouse>WH-00</warehouse>
+    <price currency="USD">146.85</price>
+    <updated>2026-04-26</updated>
+  </item>
+  <item id="00166" sku="SKU-069-00166" stock="142">
+    <name>Widget 0164</name>
+    <warehouse>WH-01</warehouse>
+    <price currency="USD">147.74</price>
+    <updated>2026-05-27</updated>
+  </item>
+  <item id="00167" sku="SKU-070-00167" stock="179">
+    <name>Widget 0177</name>
+    <warehouse>WH-02</warehouse>
+    <price currency="USD">148.63</price>
+    <updated>2026-06-28</updated>
+  </item>
+  <item id="00168" sku="SKU-071-00168" stock="216">
+    <name>Widget 0190</name>
+    <warehouse>WH-03</warehouse>
+    <price currency="USD">149.52</price>
+    <updated>2026-01-01</updated>
+  </item>
+  <item id="00169" sku="SKU-072-00169" stock="253">
+    <name>Widget 0203</name>
+    <warehouse>WH-04</warehouse>
+    <price currency="USD">150.41</price>
+    <updated>2026-02-02</updated>
+  </item>
+  <item id="00170" sku="SKU-073-00170" stock="290">
+    <name>Widget 0216</name>
+    <warehouse>WH-05</warehouse>
+    <price currency="USD">151.30</price>
+    <updated>2026-03-03</updated>
+  </item>
+  <item id="00171" sku="SKU-074-00171" stock="327">
+    <name>Widget 0229</name>
+    <warehouse>WH-06</warehouse>
+    <price currency="USD">152.19</price>
+    <updated>2026-04-04</updated>
+  </item>
+  <item id="00172" sku="SKU-075-00172" stock="364">
+    <name>Widget 0242</name>
+    <warehouse>WH-07</warehouse>
+    <price currency="USD">153.08</price>
+    <updated>2026-05-05</updated>
+  </item>
+  <item id="00173" sku="SKU-076-00173" stock="401">
+    <name>Widget 0255</name>
+    <warehouse>WH-08</warehouse>
+    <price currency="USD">153.97</price>
+    <updated>2026-06-06</updated>
+  </item>
+  <item id="00174" sku="SKU-077-00174" stock="438">
+    <name>Widget 0268</name>
+    <warehouse>WH-09</warehouse>
+    <price currency="USD">154.86</price>
+    <updated>2026-01-07</updated>
+  </item>
+  <item id="00175" sku="SKU-078-00175" stock="475">
+    <name>Widget 0281</name>
+    <warehouse>WH-10</warehouse>
+    <price currency="USD">155.75</price>
+    <updated>2026-02-08</updated>
+  </item>
+  <item id="00176" sku="SKU-079-00176" stock="12">
+    <name>Widget 0294</name>
+    <warehouse>WH-00</warehouse>
+    <price currency="USD">156.64</price>
+    <updated>2026-03-09</updated>
+  </item>
+  <item id="00177" sku="SKU-080-00177" stock="49">
+    <name>Widget 0307</name>
+    <warehouse>WH-01</warehouse>
+    <price currency="USD">157.53</price>
+    <updated>2026-04-10</updated>
+  </item>
+  <item id="00178" sku="SKU-081-00178" stock="86">
+    <name>Widget 0320</name>
+    <warehouse>WH-02</warehouse>
+    <price currency="USD">158.42</price>
+    <updated>2026-05-11</updated>
+  </item>
+  <item id="00179" sku="SKU-082-00179" stock="123">
+    <name>Widget 0333</name>
+    <warehouse>WH-03</warehouse>
+    <price currency="USD">159.31</price>
+    <updated>2026-06-12</updated>
+  </item>
+  <item id="00180" sku="SKU-083-00180" stock="160">
+    <name>Widget 0346</name>
+    <warehouse>WH-04</warehouse>
+    <price currency="USD">160.20</price>
+    <updated>2026-01-13</updated>
+  </item>
+  <item id="00181" sku="SKU-084-00181" stock="197">
+    <name>Widget 0359</name>
+    <warehouse>WH-05</warehouse>
+    <price currency="USD">161.09</price>
+    <updated>2026-02-14</updated>
+  </item>
+  <item id="00182" sku="SKU-085-00182" stock="234">
+    <name>Widget 0372</name>
+    <warehouse>WH-06</warehouse>
+    <price currency="USD">161.98</price>
+    <updated>2026-03-15</updated>
+  </item>
+  <item id="00183" sku="SKU-086-00183" stock="271">
+    <name>Widget 0385</name>
+    <warehouse>WH-07</warehouse>
+    <price currency="USD">162.87</price>
+    <updated>2026-04-16</updated>
+  </item>
+  <item id="00184" sku="SKU-087-00184" stock="308">
+    <name>Widget 0398</name>
+    <warehouse>WH-08</warehouse>
+    <price currency="USD">163.76</price>
+    <updated>2026-05-17</updated>
+  </item>
+  <item id="00185" sku="SKU-088-00185" stock="345">
+    <name>Widget 0411</name>
+    <warehouse>WH-09</warehouse>
+    <price currency="USD">164.65</price>
+    <updated>2026-06-18</updated>
+  </item>
+  <item id="00186" sku="SKU-089-00186" stock="382">
+    <name>Widget 0424</name>
+    <warehouse>WH-10</warehouse>
+    <price currency="USD">165.54</price>
+    <updated>2026-01-19</updated>
+  </item>
+  <item id="00187" sku="SKU-090-00187" stock="419">
+    <name>Widget 0437</name>
+    <warehouse>WH-00</warehouse>
+    <price currency="USD">166.43</price>
+    <updated>2026-02-20</updated>
+  </item>
+  <item id="00188" sku="SKU-091-00188" stock="456">
+    <name>Widget 0450</name>
+    <warehouse>WH-01</warehouse>
+    <price currency="USD">167.32</price>
+    <updated>2026-03-21</updated>
+  </item>
+  <item id="00189" sku="SKU-092-00189" stock="493">
+    <name>Widget 0463</name>
+    <warehouse>WH-02</warehouse>
+    <price currency="USD">168.21</price>
+    <updated>2026-04-22</updated>
+  </item>
+  <item id="00190" sku="SKU-093-00190" stock="30">
+    <name>Widget 0476</name>
+    <warehouse>WH-03</warehouse>
+    <price currency="USD">169.10</price>
+    <updated>2026-05-23</updated>
+  </item>
+  <item id="00191" sku="SKU-094-00191" stock="67">
+    <name>Widget 0489</name>
+    <warehouse>WH-04</warehouse>
+    <price currency="USD">169.99</price>
+    <updated>2026-06-24</updated>
+  </item>
+  <item id="00192" sku="SKU-095-00192" stock="104">
+    <name>Widget 0502</name>
+    <warehouse>WH-05</warehouse>
+    <price currency="USD">170.88</price>
+    <updated>2026-01-25</updated>
+  </item>
+  <item id="00193" sku="SKU-096-00193" stock="141">
+    <name>Widget 0515</name>
+    <warehouse>WH-06</warehouse>
+    <price currency="USD">171.77</price>
+    <updated>2026-02-26</updated>
+  </item>
+  <item id="00194" sku="SKU-000-00194" stock="178">
+    <name>Widget 0528</name>
+    <warehouse>WH-07</warehouse>
+    <price currency="USD">172.66</price>
+    <updated>2026-03-27</updated>
+  </item>
+  <item id="00195" sku="SKU-001-00195" stock="215">
+    <name>Widget 0541</name>
+    <warehouse>WH-08</warehouse>
+    <price currency="USD">173.55</price>
+    <updated>2026-04-28</updated>
+  </item>
+  <item id="00196" sku="SKU-002-00196" stock="252">
+    <name>Widget 0554</name>
+    <warehouse>WH-09</warehouse>
+    <price currency="USD">174.44</price>
+    <updated>2026-05-01</updated>
+  </item>
+  <item id="00197" sku="SKU-003-00197" stock="289">
+    <name>Widget 0567</name>
+    <warehouse>WH-10</warehouse>
+    <price currency="USD">175.33</price>
+    <updated>2026-06-02</updated>
+  </item>
+  <item id="00198" sku="SKU-004-00198" stock="326">
+    <name>Widget 0580</name>
+    <warehouse>WH-00</warehouse>
+    <price currency="USD">176.22</price>
+    <updated>2026-01-03</updated>
+  </item>
+  <item id="00199" sku="SKU-005-00199" stock="363">
+    <name>Widget 0593</name>
+    <warehouse>WH-01</warehouse>
+    <price currency="USD">177.11</price>
+    <updated>2026-02-04</updated>
+  </item>
+  <item id="00200" sku="SKU-006-00200" stock="400">
+    <name>Widget 0606</name>
+    <warehouse>WH-02</warehouse>
+    <price currency="USD">178.00</price>
+    <updated>2026-03-05</updated>
+  </item>
+  <item id="00201" sku="SKU-007-00201" stock="437">
+    <name>Widget 0619</name>
+    <warehouse>WH-03</warehouse>
+    <price currency="USD">178.89</price>
+    <updated>2026-04-06</updated>
+  </item>
+  <item id="00202" sku="SKU-008-00202" stock="474">
+    <name>Widget 0632</name>
+    <warehouse>WH-04</warehouse>
+    <price currency="USD">179.78</price>
+    <updated>2026-05-07</updated>
+  </item>
+  <item id="00203" sku="SKU-009-00203" stock="11">
+    <name>Widget 0645</name>
+    <warehouse>WH-05</warehouse>
+    <price currency="USD">180.67</price>
+    <updated>2026-06-08</updated>
+  </item>
+  <item id="00204" sku="SKU-010-00204" stock="48">
+    <name>Widget 0658</name>
+    <warehouse>WH-06</warehouse>
+    <price currency="USD">181.56</price>
+    <updated>2026-01-09</updated>
+  </item>
+  <item id="00205" sku="SKU-011-00205" stock="85">
+    <name>Widget 0671</name>
+    <warehouse>WH-07</warehouse>
+    <price currency="USD">182.45</price>
+    <updated>2026-02-10</updated>
+  </item>
+  <item id="00206" sku="SKU-012-00206" stock="122">
+    <name>Widget 0684</name>
+    <warehouse>WH-08</warehouse>
+    <price currency="USD">183.34</price>
+    <updated>2026-03-11</updated>
+  </item>
+  <item id="00207" sku="SKU-013-00207" stock="159">
+    <name>Widget 0697</name>
+    <warehouse>WH-09</warehouse>
+    <price currency="USD">184.23</price>
+    <updated>2026-04-12</updated>
+  </item>
+  <item id="00208" sku="SKU-014-00208" stock="196">
+    <name>Widget 0710</name>
+    <warehouse>WH-10</warehouse>
+    <price currency="USD">185.12</price>
+    <updated>2026-05-13</updated>
+  </item>
+  <item id="00209" sku="SKU-015-00209" stock="233">
+    <name>Widget 0723</name>
+    <warehouse>WH-00</warehouse>
+    <price currency="USD">186.01</price>
+    <updated>2026-06-14</updated>
+  </item>
+  <item id="00210" sku="SKU-016-00210" stock="270">
+    <name>Widget 0736</name>
+    <warehouse>WH-01</warehouse>
+    <price currency="USD">186.90</price>
+    <updated>2026-01-15</updated>
+  </item>
+  <item id="00211" sku="SKU-017-00211" stock="307">
+    <name>Widget 0749</name>
+    <warehouse>WH-02</warehouse>
+    <price currency="USD">187.79</price>
+    <updated>2026-02-16</updated>
+  </item>
+  <item id="00212" sku="SKU-018-00212" stock="344">
+    <name>Widget 0762</name>
+    <warehouse>WH-03</warehouse>
+    <price currency="USD">188.68</price>
+    <updated>2026-03-17</updated>
+  </item>
+  <item id="00213" sku="SKU-019-00213" stock="381">
+    <name>Widget 0775</name>
+    <warehouse>WH-04</warehouse>
+    <price currency="USD">189.57</price>
+    <updated>2026-04-18</updated>
+  </item>
+  <item id="00214" sku="SKU-020-00214" stock="418">
+    <name>Widget 0788</name>
+    <warehouse>WH-05</warehouse>
+    <price currency="USD">190.46</price>
+    <updated>2026-05-19</updated>
+  </item>
+  <item id="00215" sku="SKU-021-00215" stock="455">
+    <name>Widget 0801</name>
+    <warehouse>WH-06</warehouse>
+    <price currency="USD">191.35</price>
+    <updated>2026-06-20</updated>
+  </item>
+  <item id="00216" sku="SKU-022-00216" stock="492">
+    <name>Widget 0814</name>
+    <warehouse>WH-07</warehouse>
+    <price currency="USD">192.24</price>
+    <updated>2026-01-21</updated>
+  </item>
+  <item id="00217" sku="SKU-023-00217" stock="29">
+    <name>Widget 0827</name>
+    <warehouse>WH-08</warehouse>
+    <price currency="USD">193.13</price>
+    <updated>2026-02-22</updated>
+  </item>
+  <item id="00218" sku="SKU-024-00218" stock="66">
+    <name>Widget 0840</name>
+    <warehouse>WH-09</warehouse>
+    <price currency="USD">194.02</price>
+    <updated>2026-03-23</updated>
+  </item>
+  <item id="00219" sku="SKU-025-00219" stock="103">
+    <name>Widget 0853</name>
+    <warehouse>WH-10</warehouse>
+    <price currency="USD">194.91</price>
+    <updated>2026-04-24</updated>
+  </item>
+  <item id="00220" sku="SKU-026-00220" stock="140">
+    <name>Widget 0866</name>
+    <warehouse>WH-00</warehouse>
+    <price currency="USD">195.80</price>
+    <updated>2026-05-25</updated>
+  </item>
+  <item id="00221" sku="SKU-027-00221" stock="177">
+    <name>Widget 0879</name>
+    <warehouse>WH-01</warehouse>
+    <price currency="USD">196.69</price>
+    <updated>2026-06-26</updated>
+  </item>
+  <item id="00222" sku="SKU-028-00222" stock="214">
+    <name>Widget 0892</name>
+    <warehouse>WH-02</warehouse>
+    <price currency="USD">197.58</price>
+    <updated>2026-01-27</updated>
+  </item>
+  <item id="00223" sku="SKU-029-00223" stock="251">
+    <name>Widget 0905</name>
+    <warehouse>WH-03</warehouse>
+    <price currency="USD">198.47</price>
+    <updated>2026-02-28</updated>
+  </item>
+  <item id="00224" sku="SKU-030-00224" stock="288">
+    <name>Widget 0918</name>
+    <warehouse>WH-04</warehouse>
+    <price currency="USD">199.36</price>
+    <updated>2026-03-01</updated>
+  </item>
+  <item id="00225" sku="SKU-031-00225" stock="325">
+    <name>Widget 0931</name>
+    <warehouse>WH-05</warehouse>
+    <price currency="USD">200.25</price>
+    <updated>2026-04-02</updated>
+  </item>
+  <item id="00226" sku="SKU-032-00226" stock="362">
+    <name>Widget 0944</name>
+    <warehouse>WH-06</warehouse>
+    <price currency="USD">201.14</price>
+    <updated>2026-05-03</updated>
+  </item>
+  <item id="00227" sku="SKU-033-00227" stock="399">
+    <name>Widget 0957</name>
+    <warehouse>WH-07</warehouse>
+    <price currency="USD">202.03</price>
+    <updated>2026-06-04</updated>
+  </item>
+  <item id="00228" sku="SKU-034-00228" stock="436">
+    <name>Widget 0970</name>
+    <warehouse>WH-08</warehouse>
+    <price currency="USD">202.92</price>
+    <updated>2026-01-05</updated>
+  </item>
+  <item id="00229" sku="SKU-035-00229" stock="473">
+    <name>Widget 0983</name>
+    <warehouse>WH-09</warehouse>
+    <price currency="USD">203.81</price>
+    <updated>2026-02-06</updated>
+  </item>
+  <item id="00230" sku="SKU-036-00230" stock="10">
+    <name>Widget 0996</name>
+    <warehouse>WH-10</warehouse>
+    <price currency="USD">204.70</price>
+    <updated>2026-03-07</updated>
+  </item>
+  <item id="00231" sku="SKU-037-00231" stock="47">
+    <name>Widget 0012</name>
+    <warehouse>WH-00</warehouse>
+    <price currency="USD">205.59</price>
+    <updated>2026-04-08</updated>
+  </item>
+  <item id="00232" sku="SKU-038-00232" stock="84">
+    <name>Widget 0025</name>
+    <warehouse>WH-01</warehouse>
+    <price currency="USD">206.48</price>
+    <updated>2026-05-09</updated>
+  </item>
+  <item id="00233" sku="SKU-039-00233" stock="121">
+    <name>Widget 0038</name>
+    <warehouse>WH-02</warehouse>
+    <price currency="USD">207.37</price>
+    <updated>2026-06-10</updated>
+  </item>
+  <item id="00234" sku="SKU-040-00234" stock="158">
+    <name>Widget 0051</name>
+    <warehouse>WH-03</warehouse>
+    <price currency="USD">208.26</price>
+    <updated>2026-01-11</updated>
+  </item>
+  <item id="00235" sku="SKU-041-00235" stock="195">
+    <name>Widget 0064</name>
+    <warehouse>WH-04</warehouse>
+    <price currency="USD">209.15</price>
+    <updated>2026-02-12</updated>
+  </item>
+  <item id="00236" sku="SKU-042-00236" stock="232">
+    <name>Widget 0077</name>
+    <warehouse>WH-05</warehouse>
+    <price currency="USD">210.04</price>
+    <updated>2026-03-13</updated>
+  </item>
+  <item id="00237" sku="SKU-043-00237" stock="269">
+    <name>Widget 0090</name>
+    <warehouse>WH-06</warehouse>
+    <price currency="USD">210.93</price>
+    <updated>2026-04-14</updated>
+  </item>
+  <item id="00238" sku="SKU-044-00238" stock="306">
+    <name>Widget 0103</name>
+    <warehouse>WH-07</warehouse>
+    <price currency="USD">211.82</price>
+    <updated>2026-05-15</updated>
+  </item>
+  <item id="00239" sku="SKU-045-00239" stock="343">
+    <name>Widget 0116</name>
+    <warehouse>WH-08</warehouse>
+    <price currency="USD">212.71</price>
+    <updated>2026-06-16</updated>
+  </item>
+  <item id="00240" sku="SKU-046-00240" stock="380">
+    <name>Widget 0129</name>
+    <warehouse>WH-09</warehouse>
+    <price currency="USD">213.60</price>
+    <updated>2026-01-17</updated>
+  </item>
+  <item id="00241" sku="SKU-047-00241" stock="417">
+    <name>Widget 0142</name>
+    <warehouse>WH-10</warehouse>
+    <price currency="USD">214.49</price>
+    <updated>2026-02-18</updated>
+  </item>
+  <item id="00242" sku="SKU-048-00242" stock="454">
+    <name>Widget 0155</name>
+    <warehouse>WH-00</warehouse>
+    <price currency="USD">215.38</price>
+    <updated>2026-03-19</updated>
+  </item>
+  <item id="00243" sku="SKU-049-00243" stock="491">
+    <name>Widget 0168</name>
+    <warehouse>WH-01</warehouse>
+    <price currency="USD">216.27</price>
+    <updated>2026-04-20</updated>
+  </item>
+  <item id="00244" sku="SKU-050-00244" stock="28">
+    <name>Widget 0181</name>
+    <warehouse>WH-02</warehouse>
+    <price currency="USD">217.16</price>
+    <updated>2026-05-21</updated>
+  </item>
+  <item id="00245" sku="SKU-051-00245" stock="65">
+    <name>Widget 0194</name>
+    <warehouse>WH-03</warehouse>
+    <price currency="USD">218.05</price>
+    <updated>2026-06-22</updated>
+  </item>
+  <item id="00246" sku="SKU-052-00246" stock="102">
+    <name>Widget 0207</name>
+    <warehouse>WH-04</warehouse>
+    <price currency="USD">218.94</price>
+    <updated>2026-01-23</updated>
+  </item>
+  <item id="00247" sku="SKU-053-00247" stock="139">
+    <name>Widget 0220</name>
+    <warehouse>WH-05</warehouse>
+    <price currency="USD">219.83</price>
+    <updated>2026-02-24</updated>
+  </item>
+  <item id="00248" sku="SKU-054-00248" stock="176">
+    <name>Widget 0233</name>
+    <warehouse>WH-06</warehouse>
+    <price currency="USD">220.72</price>
+    <updated>2026-03-25</updated>
+  </item>
+  <item id="00249" sku="SKU-055-00249" stock="213">
+    <name>Widget 0246</name>
+    <warehouse>WH-07</warehouse>
+    <price currency="USD">221.61</price>
+    <updated>2026-04-26</updated>
+  </item>
+  <item id="00250" sku="SKU-056-00250" stock="250">
+    <name>Widget 0259</name>
+    <warehouse>WH-08</warehouse>
+    <price currency="USD">222.50</price>
+    <updated>2026-05-27</updated>
+  </item>
+  <item id="00251" sku="SKU-057-00251" stock="287">
+    <name>Widget 0272</name>
+    <warehouse>WH-09</warehouse>
+    <price currency="USD">223.39</price>
+    <updated>2026-06-28</updated>
+  </item>
+  <item id="00252" sku="SKU-058-00252" stock="324">
+    <name>Widget 0285</name>
+    <warehouse>WH-10</warehouse>
+    <price currency="USD">224.28</price>
+    <updated>2026-01-01</updated>
+  </item>
+  <item id="00253" sku="SKU-059-00253" stock="361">
+    <name>Widget 0298</name>
+    <warehouse>WH-00</warehouse>
+    <price currency="USD">225.17</price>
+    <updated>2026-02-02</updated>
+  </item>
+  <item id="00254" sku="SKU-060-00254" stock="398">
+    <name>Widget 0311</name>
+    <warehouse>WH-01</warehouse>
+    <price currency="USD">226.06</price>
+    <updated>2026-03-03</updated>
+  </item>
+  <item id="00255" sku="SKU-061-00255" stock="435">
+    <name>Widget 0324</name>
+    <warehouse>WH-02</warehouse>
+    <price currency="USD">226.95</price>
+    <updated>2026-04-04</updated>
+  </item>
+  <item id="00256" sku="SKU-062-00256" stock="472">
+    <name>Widget 0337</name>
+    <warehouse>WH-03</warehouse>
+    <price currency="USD">227.84</price>
+    <updated>2026-05-05</updated>
+  </item>
+  <item id="00257" sku="SKU-063-00257" stock="9">
+    <name>Widget 0350</name>
+    <warehouse>WH-04</warehouse>
+    <price currency="USD">228.73</price>
+    <updated>2026-06-06</updated>
+  </item>
+  <item id="00258" sku="SKU-064-00258" stock="46">
+    <name>Widget 0363</name>
+    <warehouse>WH-05</warehouse>
+    <price currency="USD">229.62</price>
+    <updated>2026-01-07</updated>
+  </item>
+  <item id="00259" sku="SKU-065-00259" stock="83">
+    <name>Widget 0376</name>
+    <warehouse>WH-06</warehouse>
+    <price currency="USD">230.51</price>
+    <updated>2026-02-08</updated>
+  </item>
+  <item id="00260" sku="SKU-066-00260" stock="120">
+    <name>Widget 0389</name>
+    <warehouse>WH-07</warehouse>
+    <price currency="USD">231.40</price>
+    <updated>2026-03-09</updated>
+  </item>
+  <item id="00261" sku="SKU-067-00261" stock="157">
+    <name>Widget 0402</name>
+    <warehouse>WH-08</warehouse>
+    <price currency="USD">232.29</price>
+    <updated>2026-04-10</updated>
+  </item>
+  <item id="00262" sku="SKU-068-00262" stock="194">
+    <name>Widget 0415</name>
+    <warehouse>WH-09</warehouse>
+    <price currency="USD">233.18</price>
+    <updated>2026-05-11</updated>
+  </item>
+  <item id="00263" sku="SKU-069-00263" stock="231">
+    <name>Widget 0428</name>
+    <warehouse>WH-10</warehouse>
+    <price currency="USD">234.07</price>
+    <updated>2026-06-12</updated>
+  </item>
+  <item id="00264" sku="SKU-070-00264" stock="268">
+    <name>Widget 0441</name>
+    <warehouse>WH-00</warehouse>
+    <price currency="USD">234.96</price>
+    <updated>2026-01-13</updated>
+  </item>
+  <item id="00265" sku="SKU-071-00265" stock="305">
+    <name>Widget 0454</name>
+    <warehouse>WH-01</warehouse>
+    <price currency="USD">235.85</price>
+    <updated>2026-02-14</updated>
+  </item>
+  <item id="00266" sku="SKU-072-00266" stock="342">
+    <name>Widget 0467</name>
+    <warehouse>WH-02</warehouse>
+    <price currency="USD">236.74</price>
+    <updated>2026-03-15</updated>
+  </item>
+  <item id="00267" sku="SKU-073-00267" stock="379">
+    <name>Widget 0480</name>
+    <warehouse>WH-03</warehouse>
+    <price currency="USD">237.63</price>
+    <updated>2026-04-16</updated>
+  </item>
+  <item id="00268" sku="SKU-074-00268" stock="416">
+    <name>Widget 0493</name>
+    <warehouse>WH-04</warehouse>
+    <price currency="USD">238.52</price>
+    <updated>2026-05-17</updated>
+  </item>
+  <item id="00269" sku="SKU-075-00269" stock="453">
+    <name>Widget 0506</name>
+    <warehouse>WH-05</warehouse>
+    <price currency="USD">239.41</price>
+    <updated>2026-06-18</updated>
+  </item>
+  <item id="00270" sku="SKU-076-00270" stock="490">
+    <name>Widget 0519</name>
+    <warehouse>WH-06</warehouse>
+    <price currency="USD">240.30</price>
+    <updated>2026-01-19</updated>
+  </item>
+  <item id="00271" sku="SKU-077-00271" stock="27">
+    <name>Widget 0532</name>
+    <warehouse>WH-07</warehouse>
+    <price currency="USD">241.19</price>
+    <updated>2026-02-20</updated>
+  </item>
+  <item id="00272" sku="SKU-078-00272" stock="64">
+    <name>Widget 0545</name>
+    <warehouse>WH-08</warehouse>
+    <price currency="USD">242.08</price>
+    <updated>2026-03-21</updated>
+  </item>
+  <item id="00273" sku="SKU-079-00273" stock="101">
+    <name>Widget 0558</name>
+    <warehouse>WH-09</warehouse>
+    <price currency="USD">242.97</price>
+    <updated>2026-04-22</updated>
+  </item>
+  <item id="00274" sku="SKU-080-00274" stock="138">
+    <name>Widget 0571</name>
+    <warehouse>WH-10</warehouse>
+    <price currency="USD">243.86</price>
+    <updated>2026-05-23</updated>
+  </item>
+  <item id="00275" sku="SKU-081-00275" stock="175">
+    <name>Widget 0584</name>
+    <warehouse>WH-00</warehouse>
+    <price currency="USD">244.75</price>
+    <updated>2026-06-24</updated>
+  </item>
+  <item id="00276" sku="SKU-082-00276" stock="212">
+    <name>Widget 0597</name>
+    <warehouse>WH-01</warehouse>
+    <price currency="USD">245.64</price>
+    <updated>2026-01-25</updated>
+  </item>
+  <item id="00277" sku="SKU-083-00277" stock="249">
+    <name>Widget 0610</name>
+    <warehouse>WH-02</warehouse>
+    <price currency="USD">246.53</price>
+    <updated>2026-02-26</updated>
+  </item>
+  <item id="00278" sku="SKU-084-00278" stock="286">
+    <name>Widget 0623</name>
+    <warehouse>WH-03</warehouse>
+    <price currency="USD">247.42</price>
+    <updated>2026-03-27</updated>
+  </item>
+  <item id="00279" sku="SKU-085-00279" stock="323">
+    <name>Widget 0636</name>
+    <warehouse>WH-04</warehouse>
+    <price currency="USD">248.31</price>
+    <updated>2026-04-28</updated>
+  </item>
+  <item id="00280" sku="SKU-086-00280" stock="360">
+    <name>Widget 0649</name>
+    <warehouse>WH-05</warehouse>
+    <price currency="USD">249.20</price>
+    <updated>2026-05-01</updated>
+  </item>
+  <item id="00281" sku="SKU-087-00281" stock="397">
+    <name>Widget 0662</name>
+    <warehouse>WH-06</warehouse>
+    <price currency="USD">250.09</price>
+    <updated>2026-06-02</updated>
+  </item>
+  <item id="00282" sku="SKU-088-00282" stock="434">
+    <name>Widget 0675</name>
+    <warehouse>WH-07</warehouse>
+    <price currency="USD">250.98</price>
+    <updated>2026-01-03</updated>
+  </item>
+  <item id="00283" sku="SKU-089-00283" stock="471">
+    <name>Widget 0688</name>
+    <warehouse>WH-08</warehouse>
+    <price currency="USD">251.87</price>
+    <updated>2026-02-04</updated>
+  </item>
+  <item id="00284" sku="SKU-090-00284" stock="8">
+    <name>Widget 0701</name>
+    <warehouse>WH-09</warehouse>
+    <price currency="USD">252.76</price>
+    <updated>2026-03-05</updated>
+  </item>
+  <item id="00285" sku="SKU-091-00285" stock="45">
+    <name>Widget 0714</name>
+    <warehouse>WH-10</warehouse>
+    <price currency="USD">253.65</price>
+    <updated>2026-04-06</updated>
+  </item>
+  <item id="00286" sku="SKU-092-00286" stock="82">
+    <name>Widget 0727</name>
+    <warehouse>WH-00</warehouse>
+    <price currency="USD">254.54</price>
+    <updated>2026-05-07</updated>
+  </item>
+  <item id="00287" sku="SKU-093-00287" stock="119">
+    <name>Widget 0740</name>
+    <warehouse>WH-01</warehouse>
+    <price currency="USD">255.43</price>
+    <updated>2026-06-08</updated>
+  </item>
+  <item id="00288" sku="SKU-094-00288" stock="156">
+    <name>Widget 0753</name>
+    <warehouse>WH-02</warehouse>
+    <price currency="USD">256.32</price>
+    <updated>2026-01-09</updated>
+  </item>
+  <item id="00289" sku="SKU-095-00289" stock="193">
+    <name>Widget 0766</name>
+    <warehouse>WH-03</warehouse>
+    <price currency="USD">257.21</price>
+    <updated>2026-02-10</updated>
+  </item>
+  <item id="00290" sku="SKU-096-00290" stock="230">
+    <name>Widget 0779</name>
+    <warehouse>WH-04</warehouse>
+    <price currency="USD">258.10</price>
+    <updated>2026-03-11</updated>
+  </item>
+  <item id="00291" sku="SKU-000-00291" stock="267">
+    <name>Widget 0792</name>
+    <warehouse>WH-05</warehouse>
+    <price currency="USD">258.99</price>
+    <updated>2026-04-12</updated>
+  </item>
+  <item id="00292" sku="SKU-001-00292" stock="304">
+    <name>Widget 0805</name>
+    <warehouse>WH-06</warehouse>
+    <price currency="USD">259.88</price>
+    <updated>2026-05-13</updated>
+  </item>
+  <item id="00293" sku="SKU-002-00293" stock="341">
+    <name>Widget 0818</name>
+    <warehouse>WH-07</warehouse>
+    <price currency="USD">260.77</price>
+    <updated>2026-06-14</updated>
+  </item>
+  <item id="00294" sku="SKU-003-00294" stock="378">
+    <name>Widget 0831</name>
+    <warehouse>WH-08</warehouse>
+    <price currency="USD">261.66</price>
+    <updated>2026-01-15</updated>
+  </item>
+  <item id="00295" sku="SKU-004-00295" stock="415">
+    <name>Widget 0844</name>
+    <warehouse>WH-09</warehouse>
+    <price currency="USD">262.55</price>
+    <updated>2026-02-16</updated>
+  </item>
+  <item id="00296" sku="SKU-005-00296" stock="452">
+    <name>Widget 0857</name>
+    <warehouse>WH-10</warehouse>
+    <price currency="USD">263.44</price>
+    <updated>2026-03-17</updated>
+  </item>
+  <item id="00297" sku="SKU-006-00297" stock="489">
+    <name>Widget 0870</name>
+    <warehouse>WH-00</warehouse>
+    <price currency="USD">264.33</price>
+    <updated>2026-04-18</updated>
+  </item>
+  <item id="00298" sku="SKU-007-00298" stock="26">
+    <name>Widget 0883</name>
+    <warehouse>WH-01</warehouse>
+    <price currency="USD">265.22</price>
+    <updated>2026-05-19</updated>
+  </item>
+  <item id="00299" sku="SKU-008-00299" stock="63">
+    <name>Widget 0896</name>
+    <warehouse>WH-02</warehouse>
+    <price currency="USD">266.11</price>
+    <updated>2026-06-20</updated>
+  </item>
+  <item id="00300" sku="SKU-009-00300" stock="100">
+    <name>Widget 0909</name>
+    <warehouse>WH-03</warehouse>
+    <price currency="USD">267.00</price>
+    <updated>2026-01-21</updated>
+  </item>
+  <item id="00301" sku="SKU-010-00301" stock="137">
+    <name>Widget 0922</name>
+    <warehouse>WH-04</warehouse>
+    <price currency="USD">267.89</price>
+    <updated>2026-02-22</updated>
+  </item>
+  <item id="00302" sku="SKU-011-00302" stock="174">
+    <name>Widget 0935</name>
+    <warehouse>WH-05</warehouse>
+    <price currency="USD">268.78</price>
+    <updated>2026-03-23</updated>
+  </item>
+  <item id="00303" sku="SKU-012-00303" stock="211">
+    <name>Widget 0948</name>
+    <warehouse>WH-06</warehouse>
+    <price currency="USD">269.67</price>
+    <updated>2026-04-24</updated>
+  </item>
+  <item id="00304" sku="SKU-013-00304" stock="248">
+    <name>Widget 0961</name>
+    <warehouse>WH-07</warehouse>
+    <price currency="USD">270.56</price>
+    <updated>2026-05-25</updated>
+  </item>
+  <item id="00305" sku="SKU-014-00305" stock="285">
+    <name>Widget 0974</name>
+    <warehouse>WH-08</warehouse>
+    <price currency="USD">271.45</price>
+    <updated>2026-06-26</updated>
+  </item>
+  <item id="00306" sku="SKU-015-00306" stock="322">
+    <name>Widget 0987</name>
+    <warehouse>WH-09</warehouse>
+    <price currency="USD">272.34</price>
+    <updated>2026-01-27</updated>
+  </item>
+  <item id="00307" sku="SKU-016-00307" stock="359">
+    <name>Widget 0003</name>
+    <warehouse>WH-10</warehouse>
+    <price currency="USD">273.23</price>
+    <updated>2026-02-28</updated>
+  </item>
+  <item id="00308" sku="SKU-017-00308" stock="396">
+    <name>Widget 0016</name>
+    <warehouse>WH-00</warehouse>
+    <price currency="USD">274.12</price>
+    <updated>2026-03-01</updated>
+  </item>
+  <item id="00309" sku="SKU-018-00309" stock="433">
+    <name>Widget 0029</name>
+    <warehouse>WH-01</warehouse>
+    <price currency="USD">275.01</price>
+    <updated>2026-04-02</updated>
+  </item>
+  <item id="00310" sku="SKU-019-00310" stock="470">
+    <name>Widget 0042</name>
+    <warehouse>WH-02</warehouse>
+    <price currency="USD">275.90</price>
+    <updated>2026-05-03</updated>
+  </item>
+  <item id="00311" sku="SKU-020-00311" stock="7">
+    <name>Widget 0055</name>
+    <warehouse>WH-03</warehouse>
+    <price currency="USD">276.79</price>
+    <updated>2026-06-04</updated>
+  </item>
+  <item id="00312" sku="SKU-021-00312" stock="44">
+    <name>Widget 0068</name>
+    <warehouse>WH-04</warehouse>
+    <price currency="USD">277.68</price>
+    <updated>2026-01-05</updated>
+  </item>
+  <item id="00313" sku="SKU-022-00313" stock="81">
+    <name>Widget 0081</name>
+    <warehouse>WH-05</warehouse>
+    <price currency="USD">278.57</price>
+    <updated>2026-02-06</updated>
+  </item>
+  <item id="00314" sku="SKU-023-00314" stock="118">
+    <name>Widget 0094</name>
+    <warehouse>WH-06</warehouse>
+    <price currency="USD">279.46</price>
+    <updated>2026-03-07</updated>
+  </item>
+  <item id="00315" sku="SKU-024-00315" stock="155">
+    <name>Widget 0107</name>
+    <warehouse>WH-07</warehouse>
+    <price currency="USD">280.35</price>
+    <updated>2026-04-08</updated>
+  </item>
+  <item id="00316" sku="SKU-025-00316" stock="192">
+    <name>Widget 0120</name>
+    <warehouse>WH-08</warehouse>
+    <price currency="USD">281.24</price>
+    <updated>2026-05-09</updated>
+  </item>
+  <item id="00317" sku="SKU-026-00317" stock="229">
+    <name>Widget 0133</name>
+    <warehouse>WH-09</warehouse>
+    <price currency="USD">282.13</price>
+    <updated>2026-06-10</updated>
+  </item>
+  <item id="00318" sku="SKU-027-00318" stock="266">
+    <name>Widget 0146</name>
+    <warehouse>WH-10</warehouse>
+    <price currency="USD">283.02</price>
+    <updated>2026-01-11</updated>
+  </item>
+  <item id="00319" sku="SKU-028-00319" stock="303">
+    <name>Widget 0159</name>
+    <warehouse>WH-00</warehouse>
+    <price currency="USD">283.91</price>
+    <updated>2026-02-12</updated>
+  </item>
+  <item id="00320" sku="SKU-029-00320" stock="340">
+    <name>Widget 0172</name>
+    <warehouse>WH-01</warehouse>
+    <price currency="USD">284.80</price>
+    <updated>2026-03-13</updated>
+  </item>
+  <item id="00321" sku="SKU-030-00321" stock="377">
+    <name>Widget 0185</name>
+    <warehouse>WH-02</warehouse>
+    <price currency="USD">285.69</price>
+    <updated>2026-04-14</updated>
+  </item>
+  <item id="00322" sku="SKU-031-00322" stock="414">
+    <name>Widget 0198</name>
+    <warehouse>WH-03</warehouse>
+    <price currency="USD">286.58</price>
+    <updated>2026-05-15</updated>
+  </item>
+  <item id="00323" sku="SKU-032-00323" stock="451">
+    <name>Widget 0211</name>
+    <warehouse>WH-04</warehouse>
+    <price currency="USD">287.47</price>
+    <updated>2026-06-16</updated>
+  </item>
+  <item id="00324" sku="SKU-033-00324" stock="488">
+    <name>Widget 0224</name>
+    <warehouse>WH-05</warehouse>
+    <price currency="USD">288.36</price>
+    <updated>2026-01-17</updated>
+  </item>
+  <item id="00325" sku="SKU-034-00325" stock="25">
+    <name>Widget 0237</name>
+    <warehouse>WH-06</warehouse>
+    <price currency="USD">289.25</price>
+    <updated>2026-02-18</updated>
+  </item>
+  <item id="00326" sku="SKU-035-00326" stock="62">
+    <name>Widget 0250</name>
+    <warehouse>WH-07</warehouse>
+    <price currency="USD">290.14</price>
+    <updated>2026-03-19</updated>
+  </item>
+  <item id="00327" sku="SKU-036-00327" stock="99">
+    <name>Widget 0263</name>
+    <warehouse>WH-08</warehouse>
+    <price currency="USD">291.03</price>
+    <updated>2026-04-20</updated>
+  </item>
+  <item id="00328" sku="SKU-037-00328" stock="136">
+    <name>Widget 0276</name>
+    <warehouse>WH-09</warehouse>
+    <price currency="USD">291.92</price>
+    <updated>2026-05-21</updated>
+  </item>
+  <item id="00329" sku="SKU-038-00329" stock="173">
+    <name>Widget 0289</name>
+    <warehouse>WH-10</warehouse>
+    <price currency="USD">292.81</price>
+    <updated>2026-06-22</updated>
+  </item>
+  <item id="00330" sku="SKU-039-00330" stock="210">
+    <name>Widget 0302</name>
+    <warehouse>WH-00</warehouse>
+    <price currency="USD">293.70</price>
+    <updated>2026-01-23</updated>
+  </item>
+  <item id="00331" sku="SKU-040-00331" stock="247">
+    <name>Widget 0315</name>
+    <warehouse>WH-01</warehouse>
+    <price currency="USD">294.59</price>
+    <updated>2026-02-24</updated>
+  </item>
+  <item id="00332" sku="SKU-041-00332" stock="284">
+    <name>Widget 0328</name>
+    <warehouse>WH-02</warehouse>
+    <price currency="USD">295.48</price>
+    <updated>2026-03-25</updated>
+  </item>
+  <item id="00333" sku="SKU-042-00333" stock="321">
+    <name>Widget 0341</name>
+    <warehouse>WH-03</warehouse>
+    <price currency="USD">296.37</price>
+    <updated>2026-04-26</updated>
+  </item>
+  <item id="00334" sku="SKU-043-00334" stock="358">
+    <name>Widget 0354</name>
+    <warehouse>WH-04</warehouse>
+    <price currency="USD">297.26</price>
+    <updated>2026-05-27</updated>
+  </item>
+  <item id="00335" sku="SKU-044-00335" stock="395">
+    <name>Widget 0367</name>
+    <warehouse>WH-05</warehouse>
+    <price currency="USD">298.15</price>
+    <updated>2026-06-28</updated>
+  </item>
+  <item id="00336" sku="SKU-045-00336" stock="432">
+    <name>Widget 0380</name>
+    <warehouse>WH-06</warehouse>
+    <price currency="USD">299.04</price>
+    <updated>2026-01-01</updated>
+  </item>
+  <item id="00337" sku="SKU-046-00337" stock="469">
+    <name>Widget 0393</name>
+    <warehouse>WH-07</warehouse>
+    <price currency="USD">299.93</price>
+    <updated>2026-02-02</updated>
+  </item>
+  <item id="00338" sku="SKU-047-00338" stock="6">
+    <name>Widget 0406</name>
+    <warehouse>WH-08</warehouse>
+    <price currency="USD">300.82</price>
+    <updated>2026-03-03</updated>
+  </item>
+  <item id="00339" sku="SKU-048-00339" stock="43">
+    <name>Widget 0419</name>
+    <warehouse>WH-09</warehouse>
+    <price currency="USD">301.71</price>
+    <updated>2026-04-04</updated>
+  </item>
+  <item id="00340" sku="SKU-049-00340" stock="80">
+    <name>Widget 0432</name>
+    <warehouse>WH-10</warehouse>
+    <price currency="USD">302.60</price>
+    <updated>2026-05-05</updated>
+  </item>
+  <item id="00341" sku="SKU-050-00341" stock="117">
+    <name>Widget 0445</name>
+    <warehouse>WH-00</warehouse>
+    <price currency="USD">303.49</price>
+    <updated>2026-06-06</updated>
+  </item>
+  <item id="00342" sku="SKU-051-00342" stock="154">
+    <name>Widget 0458</name>
+    <warehouse>WH-01</warehouse>
+    <price currency="USD">304.38</price>
+    <updated>2026-01-07</updated>
+  </item>
+  <item id="00343" sku="SKU-052-00343" stock="191">
+    <name>Widget 0471</name>
+    <warehouse>WH-02</warehouse>
+    <price currency="USD">305.27</price>
+    <updated>2026-02-08</updated>
+  </item>
+  <item id="00344" sku="SKU-053-00344" stock="228">
+    <name>Widget 0484</name>
+    <warehouse>WH-03</warehouse>
+    <price currency="USD">306.16</price>
+    <updated>2026-03-09</updated>
+  </item>
+  <item id="00345" sku="SKU-054-00345" stock="265">
+    <name>Widget 0497</name>
+    <warehouse>WH-04</warehouse>
+    <price currency="USD">307.05</price>
+    <updated>2026-04-10</updated>
+  </item>
+  <item id="00346" sku="SKU-055-00346" stock="302">
+    <name>Widget 0510</name>
+    <warehouse>WH-05</warehouse>
+    <price currency="USD">307.94</price>
+    <updated>2026-05-11</updated>
+  </item>
+  <item id="00347" sku="SKU-056-00347" stock="339">
+    <name>Widget 0523</name>
+    <warehouse>WH-06</warehouse>
+    <price currency="USD">308.83</price>
+    <updated>2026-06-12</updated>
+  </item>
+  <item id="00348" sku="SKU-057-00348" stock="376">
+    <name>Widget 0536</name>
+    <warehouse>WH-07</warehouse>
+    <price currency="USD">309.72</price>
+    <updated>2026-01-13</updated>
+  </item>
+  <item id="00349" sku="SKU-058-00349" stock="413">
+    <name>Widget 0549</name>
+    <warehouse>WH-08</warehouse>
+    <price currency="USD">310.61</price>
+    <updated>2026-02-14</updated>
+  </item>
+  <item id="00350" sku="SKU-059-00350" stock="450">
+    <name>Widget 0562</name>
+    <warehouse>WH-09</warehouse>
+    <price currency="USD">311.50</price>
+    <updated>2026-03-15</updated>
+  </item>
+  <item id="00351" sku="SKU-060-00351" stock="487">
+    <name>Widget 0575</name>
+    <warehouse>WH-10</warehouse>
+    <price currency="USD">312.39</price>
+    <updated>2026-04-16</updated>
+  </item>
+  <item id="00352" sku="SKU-061-00352" stock="24">
+    <name>Widget 0588</name>
+    <warehouse>WH-00</warehouse>
+    <price currency="USD">313.28</price>
+    <updated>2026-05-17</updated>
+  </item>
+  <item id="00353" sku="SKU-062-00353" stock="61">
+    <name>Widget 0601</name>
+    <warehouse>WH-01</warehouse>
+    <price currency="USD">314.17</price>
+    <updated>2026-06-18</updated>
+  </item>
+  <item id="00354" sku="SKU-063-00354" stock="98">
+    <name>Widget 0614</name>
+    <warehouse>WH-02</warehouse>
+    <price currency="USD">315.06</price>
+    <updated>2026-01-19</updated>
+  </item>
+  <item id="00355" sku="SKU-064-00355" stock="135">
+    <name>Widget 0627</name>
+    <warehouse>WH-03</warehouse>
+    <price currency="USD">315.95</price>
+    <updated>2026-02-20</updated>
+  </item>
+  <item id="00356" sku="SKU-065-00356" stock="172">
+    <name>Widget 0640</name>
+    <warehouse>WH-04</warehouse>
+    <price currency="USD">316.84</price>
+    <updated>2026-03-21</updated>
+  </item>
+  <item id="00357" sku="SKU-066-00357" stock="209">
+    <name>Widget 0653</name>
+    <warehouse>WH-05</warehouse>
+    <price currency="USD">317.73</price>
+    <updated>2026-04-22</updated>
+  </item>
+  <item id="00358" sku="SKU-067-00358" stock="246">
+    <name>Widget 0666</name>
+    <warehouse>WH-06</warehouse>
+    <price currency="USD">318.62</price>
+    <updated>2026-05-23</updated>
+  </item>
+  <item id="00359" sku="SKU-068-00359" stock="283">
+    <name>Widget 0679</name>
+    <warehouse>WH-07</warehouse>
+    <price currency="USD">319.51</price>
+    <updated>2026-06-24</updated>
+  </item>
+  <item id="00360" sku="SKU-069-00360" stock="320">
+    <name>Widget 0692</name>
+    <warehouse>WH-08</warehouse>
+    <price currency="USD">320.40</price>
+    <updated>2026-01-25</updated>
+  </item>
+  <item id="00361" sku="SKU-070-00361" stock="357">
+    <name>Widget 0705</name>
+    <warehouse>WH-09</warehouse>
+    <price currency="USD">321.29</price>
+    <updated>2026-02-26</updated>
+  </item>
+  <item id="00362" sku="SKU-071-00362" stock="394">
+    <name>Widget 0718</name>
+    <warehouse>WH-10</warehouse>
+    <price currency="USD">322.18</price>
+    <updated>2026-03-27</updated>
+  </item>
+  <item id="00363" sku="SKU-072-00363" stock="431">
+    <name>Widget 0731</name>
+    <warehouse>WH-00</warehouse>
+    <price currency="USD">323.07</price>
+    <updated>2026-04-28</updated>
+  </item>
+  <item id="00364" sku="SKU-073-00364" stock="468">
+    <name>Widget 0744</name>
+    <warehouse>WH-01</warehouse>
+    <price currency="USD">323.96</price>
+    <updated>2026-05-01</updated>
+  </item>
+  <item id="00365" sku="SKU-074-00365" stock="5">
+    <name>Widget 0757</name>
+    <warehouse>WH-02</warehouse>
+    <price currency="USD">324.85</price>
+    <updated>2026-06-02</updated>
+  </item>
+  <item id="00366" sku="SKU-075-00366" stock="42">
+    <name>Widget 0770</name>
+    <warehouse>WH-03</warehouse>
+    <price currency="USD">325.74</price>
+    <updated>2026-01-03</updated>
+  </item>
+  <item id="00367" sku="SKU-076-00367" stock="79">
+    <name>Widget 0783</name>
+    <warehouse>WH-04</warehouse>
+    <price currency="USD">326.63</price>
+    <updated>2026-02-04</updated>
+  </item>
+  <item id="00368" sku="SKU-077-00368" stock="116">
+    <name>Widget 0796</name>
+    <warehouse>WH-05</warehouse>
+    <price currency="USD">327.52</price>
+    <updated>2026-03-05</updated>
+  </item>
+  <item id="00369" sku="SKU-078-00369" stock="153">
+    <name>Widget 0809</name>
+    <warehouse>WH-06</warehouse>
+    <price currency="USD">328.41</price>
+    <updated>2026-04-06</updated>
+  </item>
+  <item id="00370" sku="SKU-079-00370" stock="190">
+    <name>Widget 0822</name>
+    <warehouse>WH-07</warehouse>
+    <price currency="USD">329.30</price>
+    <updated>2026-05-07</updated>
+  </item>
+  <item id="00371" sku="SKU-080-00371" stock="227">
+    <name>Widget 0835</name>
+    <warehouse>WH-08</warehouse>
+    <price currency="USD">330.19</price>
+    <updated>2026-06-08</updated>
+  </item>
+  <item id="00372" sku="SKU-081-00372" stock="264">
+    <name>Widget 0848</name>
+    <warehouse>WH-09</warehouse>
+    <price currency="USD">331.08</price>
+    <updated>2026-01-09</updated>
+  </item>
+  <item id="00373" sku="SKU-082-00373" stock="301">
+    <name>Widget 0861</name>
+    <warehouse>WH-10</warehouse>
+    <price currency="USD">331.97</price>
+    <updated>2026-02-10</updated>
+  </item>
+  <item id="00374" sku="SKU-083-00374" stock="338">
+    <name>Widget 0874</name>
+    <warehouse>WH-00</warehouse>
+    <price currency="USD">332.86</price>
+    <updated>2026-03-11</updated>
+  </item>
+  <item id="00375" sku="SKU-084-00375" stock="375">
+    <name>Widget 0887</name>
+    <warehouse>WH-01</warehouse>
+    <price currency="USD">333.75</price>
+    <updated>2026-04-12</updated>
+  </item>
+  <item id="00376" sku="SKU-085-00376" stock="412">
+    <name>Widget 0900</name>
+    <warehouse>WH-02</warehouse>
+    <price currency="USD">334.64</price>
+    <updated>2026-05-13</updated>
+  </item>
+  <item id="00377" sku="SKU-086-00377" stock="449">
+    <name>Widget 0913</name>
+    <warehouse>WH-03</warehouse>
+    <price currency="USD">335.53</price>
+    <updated>2026-06-14</updated>
+  </item>
+  <item id="00378" sku="SKU-087-00378" stock="486">
+    <name>Widget 0926</name>
+    <warehouse>WH-04</warehouse>
+    <price currency="USD">336.42</price>
+    <updated>2026-01-15</updated>
+  </item>
+  <item id="00379" sku="SKU-088-00379" stock="23">
+    <name>Widget 0939</name>
+    <warehouse>WH-05</warehouse>
+    <price currency="USD">337.31</price>
+    <updated>2026-02-16</updated>
+  </item>
+  <item id="00380" sku="SKU-089-00380" stock="60">
+    <name>Widget 0952</name>
+    <warehouse>WH-06</warehouse>
+    <price currency="USD">338.20</price>
+    <updated>2026-03-17</updated>
+  </item>
+  <item id="00381" sku="SKU-090-00381" stock="97">
+    <name>Widget 0965</name>
+    <warehouse>WH-07</warehouse>
+    <price currency="USD">339.09</price>
+    <updated>2026-04-18</updated>
+  </item>
+  <item id="00382" sku="SKU-091-00382" stock="134">
+    <name>Widget 0978</name>
+    <warehouse>WH-08</warehouse>
+    <price currency="USD">339.98</price>
+    <updated>2026-05-19</updated>
+  </item>
+  <item id="00383" sku="SKU-092-00383" stock="171">
+    <name>Widget 0991</name>
+    <warehouse>WH-09</warehouse>
+    <price currency="USD">340.87</price>
+    <updated>2026-06-20</updated>
+  </item>
+  <item id="00384" sku="SKU-093-00384" stock="208">
+    <name>Widget 0007</name>
+    <warehouse>WH-10</warehouse>
+    <price currency="USD">341.76</price>
+    <updated>2026-01-21</updated>
+  </item>
+  <item id="00385" sku="SKU-094-00385" stock="245">
+    <name>Widget 0020</name>
+    <warehouse>WH-00</warehouse>
+    <price currency="USD">342.65</price>
+    <updated>2026-02-22</updated>
+  </item>
+  <item id="00386" sku="SKU-095-00386" stock="282">
+    <name>Widget 0033</name>
+    <warehouse>WH-01</warehouse>
+    <price currency="USD">343.54</price>
+    <updated>2026-03-23</updated>
+  </item>
+  <item id="00387" sku="SKU-096-00387" stock="319">
+    <name>Widget 0046</name>
+    <warehouse>WH-02</warehouse>
+    <price currency="USD">344.43</price>
+    <updated>2026-04-24</updated>
+  </item>
+  <item id="00388" sku="SKU-000-00388" stock="356">
+    <name>Widget 0059</name>
+    <warehouse>WH-03</warehouse>
+    <price currency="USD">345.32</price>
+    <updated>2026-05-25</updated>
+  </item>
+  <item id="00389" sku="SKU-001-00389" stock="393">
+    <name>Widget 0072</name>
+    <warehouse>WH-04</warehouse>
+    <price currency="USD">346.21</price>
+    <updated>2026-06-26</updated>
+  </item>
+  <item id="00390" sku="SKU-002-00390" stock="430">
+    <name>Widget 0085</name>
+    <warehouse>WH-05</warehouse>
+    <price currency="USD">347.10</price>
+    <updated>2026-01-27</updated>
+  </item>
+  <item id="00391" sku="SKU-003-00391" stock="467">
+    <name>Widget 0098</name>
+    <warehouse>WH-06</warehouse>
+    <price currency="USD">347.99</price>
+    <updated>2026-02-28</updated>
+  </item>
+  <item id="00392" sku="SKU-004-00392" stock="4">
+    <name>Widget 0111</name>
+    <warehouse>WH-07</warehouse>
+    <price currency="USD">348.88</price>
+    <updated>2026-03-01</updated>
+  </item>
+  <item id="00393" sku="SKU-005-00393" stock="41">
+    <name>Widget 0124</name>
+    <warehouse>WH-08</warehouse>
+    <price currency="USD">349.77</price>
+    <updated>2026-04-02</updated>
+  </item>
+  <item id="00394" sku="SKU-006-00394" stock="78">
+    <name>Widget 0137</name>
+    <warehouse>WH-09</warehouse>
+    <price currency="USD">350.66</price>
+    <updated>2026-05-03</updated>
+  </item>
+  <item id="00395" sku="SKU-007-00395" stock="115">
+    <name>Widget 0150</name>
+    <warehouse>WH-10</warehouse>
+    <price currency="USD">351.55</price>
+    <updated>2026-06-04</updated>
+  </item>
+  <item id="00396" sku="SKU-008-00396" stock="152">
+    <name>Widget 0163</name>
+    <warehouse>WH-00</warehouse>
+    <price currency="USD">352.44</price>
+    <updated>2026-01-05</updated>
+  </item>
+  <item id="00397" sku="SKU-009-00397" stock="189">
+    <name>Widget 0176</name>
+    <warehouse>WH-01</warehouse>
+    <price currency="USD">353.33</price>
+    <updated>2026-02-06</updated>
+  </item>
+  <item id="00398" sku="SKU-010-00398" stock="226">
+    <name>Widget 0189</name>
+    <warehouse>WH-02</warehouse>
+    <price currency="USD">354.22</price>
+    <updated>2026-03-07</updated>
+  </item>
+  <item id="00399" sku="SKU-011-00399" stock="263">
+    <name>Widget 0202</name>
+    <warehouse>WH-03</warehouse>
+    <price currency="USD">355.11</price>
+    <updated>2026-04-08</updated>
+  </item>
+  <item id="00400" sku="SKU-012-00400" stock="300">
+    <name>Widget 0215</name>
+    <warehouse>WH-04</warehouse>
+    <price currency="USD">356.00</price>
+    <updated>2026-05-09</updated>
+  </item>
+  <item id="00401" sku="SKU-013-00401" stock="337">
+    <name>Widget 0228</name>
+    <warehouse>WH-05</warehouse>
+    <price currency="USD">356.89</price>
+    <updated>2026-06-10</updated>
+  </item>
+  <item id="00402" sku="SKU-014-00402" stock="374">
+    <name>Widget 0241</name>
+    <warehouse>WH-06</warehouse>
+    <price currency="USD">357.78</price>
+    <updated>2026-01-11</updated>
+  </item>
+  <item id="00403" sku="SKU-015-00403" stock="411">
+    <name>Widget 0254</name>
+    <warehouse>WH-07</warehouse>
+    <price currency="USD">358.67</price>
+    <updated>2026-02-12</updated>
+  </item>
+  <item id="00404" sku="SKU-016-00404" stock="448">
+    <name>Widget 0267</name>
+    <warehouse>WH-08</warehouse>
+    <price currency="USD">359.56</price>
+    <updated>2026-03-13</updated>
+  </item>
+  <item id="00405" sku="SKU-017-00405" stock="485">
+    <name>Widget 0280</name>
+    <warehouse>WH-09</warehouse>
+    <price currency="USD">360.45</price>
+    <updated>2026-04-14</updated>
+  </item>
+  <item id="00406" sku="SKU-018-00406" stock="22">
+    <name>Widget 0293</name>
+    <warehouse>WH-10</warehouse>
+    <price currency="USD">361.34</price>
+    <updated>2026-05-15</updated>
+  </item>
+  <item id="00407" sku="SKU-019-00407" stock="59">
+    <name>Widget 0306</name>
+    <warehouse>WH-00</warehouse>
+    <price currency="USD">362.23</price>
+    <updated>2026-06-16</updated>
+  </item>
+  <item id="00408" sku="SKU-020-00408" stock="96">
+    <name>Widget 0319</name>
+    <warehouse>WH-01</warehouse>
+    <price currency="USD">363.12</price>
+    <updated>2026-01-17</updated>
+  </item>
+  <item id="00409" sku="SKU-021-00409" stock="133">
+    <name>Widget 0332</name>
+    <warehouse>WH-02</warehouse>
+    <price currency="USD">364.01</price>
+    <updated>2026-02-18</updated>
+  </item>
+  <item id="00410" sku="SKU-022-00410" stock="170">
+    <name>Widget 0345</name>
+    <warehouse>WH-03</warehouse>
+    <price currency="USD">364.90</price>
+    <updated>2026-03-19</updated>
+  </item>
+  <item id="00411" sku="SKU-023-00411" stock="207">
+    <name>Widget 0358</name>
+    <warehouse>WH-04</warehouse>
+    <price currency="USD">365.79</price>
+    <updated>2026-04-20</updated>
+  </item>
+  <item id="00412" sku="SKU-024-00412" stock="244">
+    <name>Widget 0371</name>
+    <warehouse>WH-05</warehouse>
+    <price currency="USD">366.68</price>
+    <updated>2026-05-21</updated>
+  </item>
+  <item id="00413" sku="SKU-025-00413" stock="281">
+    <name>Widget 0384</name>
+    <warehouse>WH-06</warehouse>
+    <price currency="USD">367.57</price>
+    <updated>2026-06-22</updated>
+  </item>
+  <item id="00414" sku="SKU-026-00414" stock="318">
+    <name>Widget 0397</name>
+    <warehouse>WH-07</warehouse>
+    <price currency="USD">368.46</price>
+    <updated>2026-01-23</updated>
+  </item>
+  <item id="00415" sku="SKU-027-00415" stock="355">
+    <name>Widget 0410</name>
+    <warehouse>WH-08</warehouse>
+    <price currency="USD">369.35</price>
+    <updated>2026-02-24</updated>
+  </item>
+  <item id="00416" sku="SKU-028-00416" stock="392">
+    <name>Widget 0423</name>
+    <warehouse>WH-09</warehouse>
+    <price currency="USD">370.24</price>
+    <updated>2026-03-25</updated>
+  </item>
+  <item id="00417" sku="SKU-029-00417" stock="429">
+    <name>Widget 0436</name>
+    <warehouse>WH-10</warehouse>
+    <price currency="USD">371.13</price>
+    <updated>2026-04-26</updated>
+  </item>
+  <item id="00418" sku="SKU-030-00418" stock="466">
+    <name>Widget 0449</name>
+    <warehouse>WH-00</warehouse>
+    <price currency="USD">372.02</price>
+    <updated>2026-05-27</updated>
+  </item>
+  <item id="00419" sku="SKU-031-00419" stock="3">
+    <name>Widget 0462</name>
+    <warehouse>WH-01</warehouse>
+    <price currency="USD">372.91</price>
+    <updated>2026-06-28</updated>
+  </item>
+  <item id="00420" sku="SKU-032-00420" stock="40">
+    <name>Widget 0475</name>
+    <warehouse>WH-02</warehouse>
+    <price currency="USD">373.80</price>
+    <updated>2026-01-01</updated>
+  </item>
+  <item id="00421" sku="SKU-033-00421" stock="77">
+    <name>Widget 0488</name>
+    <warehouse>WH-03</warehouse>
+    <price currency="USD">374.69</price>
+    <updated>2026-02-02</updated>
+  </item>
+  <item id="00422" sku="SKU-034-00422" stock="114">
+    <name>Widget 0501</name>
+    <warehouse>WH-04</warehouse>
+    <price currency="USD">375.58</price>
+    <updated>2026-03-03</updated>
+  </item>
+  <item id="00423" sku="SKU-035-00423" stock="151">
+    <name>Widget 0514</name>
+    <warehouse>WH-05</warehouse>
+    <price currency="USD">376.47</price>
+    <updated>2026-04-04</updated>
+  </item>
+  <item id="00424" sku="SKU-036-00424" stock="188">
+    <name>Widget 0527</name>
+    <warehouse>WH-06</warehouse>
+    <price currency="USD">377.36</price>
+    <updated>2026-05-05</updated>
+  </item>
+  <item id="00425" sku="SKU-037-00425" stock="225">
+    <name>Widget 0540</name>
+    <warehouse>WH-07</warehouse>
+    <price currency="USD">378.25</price>
+    <updated>2026-06-06</updated>
+  </item>
+  <item id="00426" sku="SKU-038-00426" stock="262">
+    <name>Widget 0553</name>
+    <warehouse>WH-08</warehouse>
+    <price currency="USD">379.14</price>
+    <updated>2026-01-07</updated>
+  </item>
+  <item id="00427" sku="SKU-039-00427" stock="299">
+    <name>Widget 0566</name>
+    <warehouse>WH-09</warehouse>
+    <price currency="USD">380.03</price>
+    <updated>2026-02-08</updated>
+  </item>
+  <item id="00428" sku="SKU-040-00428" stock="336">
+    <name>Widget 0579</name>
+    <warehouse>WH-10</warehouse>
+    <price currency="USD">380.92</price>
+    <updated>2026-03-09</updated>
+  </item>
+  <item id="00429" sku="SKU-041-00429" stock="373">
+    <name>Widget 0592</name>
+    <warehouse>WH-00</warehouse>
+    <price currency="USD">381.81</price>
+    <updated>2026-04-10</updated>
+  </item>
+  <item id="00430" sku="SKU-042-00430" stock="410">
+    <name>Widget 0605</name>
+    <warehouse>WH-01</warehouse>
+    <price currency="USD">382.70</price>
+    <updated>2026-05-11</updated>
+  </item>
+  <item id="00431" sku="SKU-043-00431" stock="447">
+    <name>Widget 0618</name>
+    <warehouse>WH-02</warehouse>
+    <price currency="USD">383.59</price>
+    <updated>2026-06-12</updated>
+  </item>
+  <item id="00432" sku="SKU-044-00432" stock="484">
+    <name>Widget 0631</name>
+    <warehouse>WH-03</warehouse>
+    <price currency="USD">384.48</price>
+    <updated>2026-01-13</updated>
+  </item>
+  <item id="00433" sku="SKU-045-00433" stock="21">
+    <name>Widget 0644</name>
+    <warehouse>WH-04</warehouse>
+    <price currency="USD">385.37</price>
+    <updated>2026-02-14</updated>
+  </item>
+  <item id="00434" sku="SKU-046-00434" stock="58">
+    <name>Widget 0657</name>
+    <warehouse>WH-05</warehouse>
+    <price currency="USD">386.26</price>
+    <updated>2026-03-15</updated>
+  </item>
+  <item id="00435" sku="SKU-047-00435" stock="95">
+    <name>Widget 0670</name>
+    <warehouse>WH-06</warehouse>
+    <price currency="USD">387.15</price>
+    <updated>2026-04-16</updated>
+  </item>
+  <item id="00436" sku="SKU-048-00436" stock="132">
+    <name>Widget 0683</name>
+    <warehouse>WH-07</warehouse>
+    <price currency="USD">388.04</price>
+    <updated>2026-05-17</updated>
+  </item>
+  <item id="00437" sku="SKU-049-00437" stock="169">
+    <name>Widget 0696</name>
+    <warehouse>WH-08</warehouse>
+    <price currency="USD">388.93</price>
+    <updated>2026-06-18</updated>
+  </item>
+  <item id="00438" sku="SKU-050-00438" stock="206">
+    <name>Widget 0709</name>
+    <warehouse>WH-09</warehouse>
+    <price currency="USD">389.82</price>
+    <updated>2026-01-19</updated>
+  </item>
+  <item id="00439" sku="SKU-051-00439" stock="243">
+    <name>Widget 0722</name>
+    <warehouse>WH-10</warehouse>
+    <price currency="USD">390.71</price>
+    <updated>2026-02-20</updated>
+  </item>
+  <item id="00440" sku="SKU-052-00440" stock="280">
+    <name>Widget 0735</name>
+    <warehouse>WH-00</warehouse>
+    <price currency="USD">391.60</price>
+    <updated>2026-03-21</updated>
+  </item>
+  <item id="00441" sku="SKU-053-00441" stock="317">
+    <name>Widget 0748</name>
+    <warehouse>WH-01</warehouse>
+    <price currency="USD">392.49</price>
+    <updated>2026-04-22</updated>
+  </item>
+  <item id="00442" sku="SKU-054-00442" stock="354">
+    <name>Widget 0761</name>
+    <warehouse>WH-02</warehouse>
+    <price currency="USD">393.38</price>
+    <updated>2026-05-23</updated>
+  </item>
+  <item id="00443" sku="SKU-055-00443" stock="391">
+    <name>Widget 0774</name>
+    <warehouse>WH-03</warehouse>
+    <price currency="USD">394.27</price>
+    <updated>2026-06-24</updated>
+  </item>
+  <item id="00444" sku="SKU-056-00444" stock="428">
+    <name>Widget 0787</name>
+    <warehouse>WH-04</warehouse>
+    <price currency="USD">395.16</price>
+    <updated>2026-01-25</updated>
+  </item>
+  <item id="00445" sku="SKU-057-00445" stock="465">
+    <name>Widget 0800</name>
+    <warehouse>WH-05</warehouse>
+    <price currency="USD">396.05</price>
+    <updated>2026-02-26</updated>
+  </item>
+  <item id="00446" sku="SKU-058-00446" stock="2">
+    <name>Widget 0813</name>
+    <warehouse>WH-06</warehouse>
+    <price currency="USD">396.94</price>
+    <updated>2026-03-27</updated>
+  </item>
+  <item id="00447" sku="SKU-059-00447" stock="39">
+    <name>Widget 0826</name>
+    <warehouse>WH-07</warehouse>
+    <price currency="USD">397.83</price>
+    <updated>2026-04-28</updated>
+  </item>
+  <item id="00448" sku="SKU-060-00448" stock="76">
+    <name>Widget 0839</name>
+    <warehouse>WH-08</warehouse>
+    <price currency="USD">398.72</price>
+    <updated>2026-05-01</updated>
+  </item>
+  <item id="00449" sku="SKU-061-00449" stock="113">
+    <name>Widget 0852</name>
+    <warehouse>WH-09</warehouse>
+    <price currency="USD">399.61</price>
+    <updated>2026-06-02</updated>
+  </item>
+  <item id="00450" sku="SKU-062-00450" stock="150">
+    <name>Widget 0865</name>
+    <warehouse>WH-10</warehouse>
+    <price currency="USD">400.50</price>
+    <updated>2026-01-03</updated>
+  </item>
+  <item id="00451" sku="SKU-063-00451" stock="187">
+    <name>Widget 0878</name>
+    <warehouse>WH-00</warehouse>
+    <price currency="USD">401.39</price>
+    <updated>2026-02-04</updated>
+  </item>
+  <item id="00452" sku="SKU-064-00452" stock="224">
+    <name>Widget 0891</name>
+    <warehouse>WH-01</warehouse>
+    <price currency="USD">402.28</price>
+    <updated>2026-03-05</updated>
+  </item>
+  <item id="00453" sku="SKU-065-00453" stock="261">
+    <name>Widget 0904</name>
+    <warehouse>WH-02</warehouse>
+    <price currency="USD">403.17</price>
+    <updated>2026-04-06</updated>
+  </item>
+  <item id="00454" sku="SKU-066-00454" stock="298">
+    <name>Widget 0917</name>
+    <warehouse>WH-03</warehouse>
+    <price currency="USD">404.06</price>
+    <updated>2026-05-07</updated>
+  </item>
+  <item id="00455" sku="SKU-067-00455" stock="335">
+    <name>Widget 0930</name>
+    <warehouse>WH-04</warehouse>
+    <price currency="USD">404.95</price>
+    <updated>2026-06-08</updated>
+  </item>
+  <item id="00456" sku="SKU-068-00456" stock="372">
+    <name>Widget 0943</name>
+    <warehouse>WH-05</warehouse>
+    <price currency="USD">405.84</price>
+    <updated>2026-01-09</updated>
+  </item>
+  <item id="00457" sku="SKU-069-00457" stock="409">
+    <name>Widget 0956</name>
+    <warehouse>WH-06</warehouse>
+    <price currency="USD">406.73</price>
+    <updated>2026-02-10</updated>
+  </item>
+  <item id="00458" sku="SKU-070-00458" stock="446">
+    <name>Widget 0969</name>
+    <warehouse>WH-07</warehouse>
+    <price currency="USD">407.62</price>
+    <updated>2026-03-11</updated>
+  </item>
+  <item id="00459" sku="SKU-071-00459" stock="483">
+    <name>Widget 0982</name>
+    <warehouse>WH-08</warehouse>
+    <price currency="USD">408.51</price>
+    <updated>2026-04-12</updated>
+  </item>
+  <item id="00460" sku="SKU-072-00460" stock="20">
+    <name>Widget 0995</name>
+    <warehouse>WH-09</warehouse>
+    <price currency="USD">409.40</price>
+    <updated>2026-05-13</updated>
+  </item>
+  <item id="00461" sku="SKU-073-00461" stock="57">
+    <name>Widget 0011</name>
+    <warehouse>WH-10</warehouse>
+    <price currency="USD">410.29</price>
+    <updated>2026-06-14</updated>
+  </item>
+  <item id="00462" sku="SKU-074-00462" stock="94">
+    <name>Widget 0024</name>
+    <warehouse>WH-00</warehouse>
+    <price currency="USD">411.18</price>
+    <updated>2026-01-15</updated>
+  </item>
+  <item id="00463" sku="SKU-075-00463" stock="131">
+    <name>Widget 0037</name>
+    <warehouse>WH-01</warehouse>
+    <price currency="USD">412.07</price>
+    <updated>2026-02-16</updated>
+  </item>
+  <item id="00464" sku="SKU-076-00464" stock="168">
+    <name>Widget 0050</name>
+    <warehouse>WH-02</warehouse>
+    <price currency="USD">412.96</price>
+    <updated>2026-03-17</updated>
+  </item>
+  <item id="00465" sku="SKU-077-00465" stock="205">
+    <name>Widget 0063</name>
+    <warehouse>WH-03</warehouse>
+    <price currency="USD">413.85</price>
+    <updated>2026-04-18</updated>
+  </item>
+  <item id="00466" sku="SKU-078-00466" stock="242">
+    <name>Widget 0076</name>
+    <warehouse>WH-04</warehouse>
+    <price currency="USD">414.74</price>
+    <updated>2026-05-19</updated>
+  </item>
+  <item id="00467" sku="SKU-079-00467" stock="279">
+    <name>Widget 0089</name>
+    <warehouse>WH-05</warehouse>
+    <price currency="USD">415.63</price>
+    <updated>2026-06-20</updated>
+  </item>
+  <item id="00468" sku="SKU-080-00468" stock="316">
+    <name>Widget 0102</name>
+    <warehouse>WH-06</warehouse>
+    <price currency="USD">416.52</price>
+    <updated>2026-01-21</updated>
+  </item>
+  <item id="00469" sku="SKU-081-00469" stock="353">
+    <name>Widget 0115</name>
+    <warehouse>WH-07</warehouse>
+    <price currency="USD">417.41</price>
+    <updated>2026-02-22</updated>
+  </item>
+  <item id="00470" sku="SKU-082-00470" stock="390">
+    <name>Widget 0128</name>
+    <warehouse>WH-08</warehouse>
+    <price currency="USD">418.30</price>
+    <updated>2026-03-23</updated>
+  </item>
+  <item id="00471" sku="SKU-083-00471" stock="427">
+    <name>Widget 0141</name>
+    <warehouse>WH-09</warehouse>
+    <price currency="USD">419.19</price>
+    <updated>2026-04-24</updated>
+  </item>
+  <item id="00472" sku="SKU-084-00472" stock="464">
+    <name>Widget 0154</name>
+    <warehouse>WH-10</warehouse>
+    <price currency="USD">420.08</price>
+    <updated>2026-05-25</updated>
+  </item>
+  <item id="00473" sku="SKU-085-00473" stock="1">
+    <name>Widget 0167</name>
+    <warehouse>WH-00</warehouse>
+    <price currency="USD">420.97</price>
+    <updated>2026-06-26</updated>
+  </item>
+  <item id="00474" sku="SKU-086-00474" stock="38">
+    <name>Widget 0180</name>
+    <warehouse>WH-01</warehouse>
+    <price currency="USD">421.86</price>
+    <updated>2026-01-27</updated>
+  </item>
+  <item id="00475" sku="SKU-087-00475" stock="75">
+    <name>Widget 0193</name>
+    <warehouse>WH-02</warehouse>
+    <price currency="USD">422.75</price>
+    <updated>2026-02-28</updated>
+  </item>
+  <item id="00476" sku="SKU-088-00476" stock="112">
+    <name>Widget 0206</name>
+    <warehouse>WH-03</warehouse>
+    <price currency="USD">423.64</price>
+    <updated>2026-03-01</updated>
+  </item>
+  <item id="00477" sku="SKU-089-00477" stock="149">
+    <name>Widget 0219</name>
+    <warehouse>WH-04</warehouse>
+    <price currency="USD">424.53</price>
+    <updated>2026-04-02</updated>
+  </item>
+  <item id="00478" sku="SKU-090-00478" stock="186">
+    <name>Widget 0232</name>
+    <warehouse>WH-05</warehouse>
+    <price currency="USD">425.42</price>
+    <updated>2026-05-03</updated>
+  </item>
+  <item id="00479" sku="SKU-091-00479" stock="223">
+    <name>Widget 0245</name>
+    <warehouse>WH-06</warehouse>
+    <price currency="USD">426.31</price>
+    <updated>2026-06-04</updated>
+  </item>
+  <item id="00480" sku="SKU-092-00480" stock="260">
+    <name>Widget 0258</name>
+    <warehouse>WH-07</warehouse>
+    <price currency="USD">427.20</price>
+    <updated>2026-01-05</updated>
+  </item>
+  <item id="00481" sku="SKU-093-00481" stock="297">
+    <name>Widget 0271</name>
+    <warehouse>WH-08</warehouse>
+    <price currency="USD">428.09</price>
+    <updated>2026-02-06</updated>
+  </item>
+  <item id="00482" sku="SKU-094-00482" stock="334">
+    <name>Widget 0284</name>
+    <warehouse>WH-09</warehouse>
+    <price currency="USD">428.98</price>
+    <updated>2026-03-07</updated>
+  </item>
+  <item id="00483" sku="SKU-095-00483" stock="371">
+    <name>Widget 0297</name>
+    <warehouse>WH-10</warehouse>
+    <price currency="USD">429.87</price>
+    <updated>2026-04-08</updated>
+  </item>
+  <item id="00484" sku="SKU-096-00484" stock="408">
+    <name>Widget 0310</name>
+    <warehouse>WH-00</warehouse>
+    <price currency="USD">430.76</price>
+    <updated>2026-05-09</updated>
+  </item>
+  <item id="00485" sku="SKU-000-00485" stock="445">
+    <name>Widget 0323</name>
+    <warehouse>WH-01</warehouse>
+    <price currency="USD">431.65</price>
+    <updated>2026-06-10</updated>
+  </item>
+  <item id="00486" sku="SKU-001-00486" stock="482">
+    <name>Widget 0336</name>
+    <warehouse>WH-02</warehouse>
+    <price currency="USD">432.54</price>
+    <updated>2026-01-11</updated>
+  </item>
+  <item id="00487" sku="SKU-002-00487" stock="19">
+    <name>Widget 0349</name>
+    <warehouse>WH-03</warehouse>
+    <price currency="USD">433.43</price>
+    <updated>2026-02-12</updated>
+  </item>
+  <item id="00488" sku="SKU-003-00488" stock="56">
+    <name>Widget 0362</name>
+    <warehouse>WH-04</warehouse>
+    <price currency="USD">434.32</price>
+    <updated>2026-03-13</updated>
+  </item>
+  <item id="00489" sku="SKU-004-00489" stock="93">
+    <name>Widget 0375</name>
+    <warehouse>WH-05</warehouse>
+    <price currency="USD">435.21</price>
+    <updated>2026-04-14</updated>
+  </item>
+  <item id="00490" sku="SKU-005-00490" stock="130">
+    <name>Widget 0388</name>
+    <warehouse>WH-06</warehouse>
+    <price currency="USD">436.10</price>
+    <updated>2026-05-15</updated>
+  </item>
+  <item id="00491" sku="SKU-006-00491" stock="167">
+    <name>Widget 0401</name>
+    <warehouse>WH-07</warehouse>
+    <price currency="USD">436.99</price>
+    <updated>2026-06-16</updated>
+  </item>
+  <item id="00492" sku="SKU-007-00492" stock="204">
+    <name>Widget 0414</name>
+    <warehouse>WH-08</warehouse>
+    <price currency="USD">437.88</price>
+    <updated>2026-01-17</updated>
+  </item>
+  <item id="00493" sku="SKU-008-00493" stock="241">
+    <name>Widget 0427</name>
+    <warehouse>WH-09</warehouse>
+    <price currency="USD">438.77</price>
+    <updated>2026-02-18</updated>
+  </item>
+  <item id="00494" sku="SKU-009-00494" stock="278">
+    <name>Widget 0440</name>
+    <warehouse>WH-10</warehouse>
+    <price currency="USD">439.66</price>
+    <updated>2026-03-19</updated>
+  </item>
+  <item id="00495" sku="SKU-010-00495" stock="315">
+    <name>Widget 0453</name>
+    <warehouse>WH-00</warehouse>
+    <price currency="USD">440.55</price>
+    <updated>2026-04-20</updated>
+  </item>
+  <item id="00496" sku="SKU-011-00496" stock="352">
+    <name>Widget 0466</name>
+    <warehouse>WH-01</warehouse>
+    <price currency="USD">441.44</price>
+    <updated>2026-05-21</updated>
+  </item>
+  <item id="00497" sku="SKU-012-00497" stock="389">
+    <name>Widget 0479</name>
+    <warehouse>WH-02</warehouse>
+    <price currency="USD">442.33</price>
+    <updated>2026-06-22</updated>
+  </item>
+  <item id="00498" sku="SKU-013-00498" stock="426">
+    <name>Widget 0492</name>
+    <warehouse>WH-03</warehouse>
+    <price currency="USD">443.22</price>
+    <updated>2026-01-23</updated>
+  </item>
+  <item id="00499" sku="SKU-014-00499" stock="463">
+    <name>Widget 0505</name>
+    <warehouse>WH-04</warehouse>
+    <price currency="USD">444.11</price>
+    <updated>2026-02-24</updated>
+  </item>
+  <item id="00500" sku="SKU-015-00500" stock="0">
+    <name>Widget 0518</name>
+    <warehouse>WH-05</warehouse>
+    <price currency="USD">445.00</price>
+    <updated>2026-03-25</updated>
+  </item>
+  <item id="00501" sku="SKU-016-00501" stock="37">
+    <name>Widget 0531</name>
+    <warehouse>WH-06</warehouse>
+    <price currency="USD">445.89</price>
+    <updated>2026-04-26</updated>
+  </item>
+  <item id="00502" sku="SKU-017-00502" stock="74">
+    <name>Widget 0544</name>
+    <warehouse>WH-07</warehouse>
+    <price currency="USD">446.78</price>
+    <updated>2026-05-27</updated>
+  </item>
+  <item id="00503" sku="SKU-018-00503" stock="111">
+    <name>Widget 0557</name>
+    <warehouse>WH-08</warehouse>
+    <price currency="USD">447.67</price>
+    <updated>2026-06-28</updated>
+  </item>
+  <item id="00504" sku="SKU-019-00504" stock="148">
+    <name>Widget 0570</name>
+    <warehouse>WH-09</warehouse>
+    <price currency="USD">448.56</price>
+    <updated>2026-01-01</updated>
+  </item>
+  <item id="00505" sku="SKU-020-00505" stock="185">
+    <name>Widget 0583</name>
+    <warehouse>WH-10</warehouse>
+    <price currency="USD">449.45</price>
+    <updated>2026-02-02</updated>
+  </item>
+  <item id="00506" sku="SKU-021-00506" stock="222">
+    <name>Widget 0596</name>
+    <warehouse>WH-00</warehouse>
+    <price currency="USD">450.34</price>
+    <updated>2026-03-03</updated>
+  </item>
+  <item id="00507" sku="SKU-022-00507" stock="259">
+    <name>Widget 0609</name>
+    <warehouse>WH-01</warehouse>
+    <price currency="USD">451.23</price>
+    <updated>2026-04-04</updated>
+  </item>
+  <item id="00508" sku="SKU-023-00508" stock="296">
+    <name>Widget 0622</name>
+    <warehouse>WH-02</warehouse>
+    <price currency="USD">452.12</price>
+    <updated>2026-05-05</updated>
+  </item>
+  <item id="00509" sku="SKU-024-00509" stock="333">
+    <name>Widget 0635</name>
+    <warehouse>WH-03</warehouse>
+    <price currency="USD">453.01</price>
+    <updated>2026-06-06</updated>
+  </item>
+  <item id="00510" sku="SKU-025-00510" stock="370">
+    <name>Widget 0648</name>
+    <warehouse>WH-04</warehouse>
+    <price currency="USD">453.90</price>
+    <updated>2026-01-07</updated>
+  </item>
+  <item id="00511" sku="SKU-026-00511" stock="407">
+    <name>Widget 0661</name>
+    <warehouse>WH-05</warehouse>
+    <price currency="USD">454.79</price>
+    <updated>2026-02-08</updated>
+  </item>
+  <item id="00512" sku="SKU-027-00512" stock="444">
+    <name>Widget 0674</name>
+    <warehouse>WH-06</warehouse>
+    <price currency="USD">455.68</price>
+    <updated>2026-03-09</updated>
+  </item>
+  <item id="00513" sku="SKU-028-00513" stock="481">
+    <name>Widget 0687</name>
+    <warehouse>WH-07</warehouse>
+    <price currency="USD">456.57</price>
+    <updated>2026-04-10</updated>
+  </item>
+  <item id="00514" sku="SKU-029-00514" stock="18">
+    <name>Widget 0700</name>
+    <warehouse>WH-08</warehouse>
+    <price currency="USD">457.46</price>
+    <updated>2026-05-11</updated>
+  </item>
+  <item id="00515" sku="SKU-030-00515" stock="55">
+    <name>Widget 0713</name>
+    <warehouse>WH-09</warehouse>
+    <price currency="USD">458.35</price>
+    <updated>2026-06-12</updated>
+  </item>
+  <item id="00516" sku="SKU-031-00516" stock="92">
+    <name>Widget 0726</name>
+    <warehouse>WH-10</warehouse>
+    <price currency="USD">459.24</price>
+    <updated>2026-01-13</updated>
+  </item>
+  <item id="00517" sku="SKU-032-00517" stock="129">
+    <name>Widget 0739</name>
+    <warehouse>WH-00</warehouse>
+    <price currency="USD">460.13</price>
+    <updated>2026-02-14</updated>
+  </item>
+  <item id="00518" sku="SKU-033-00518" stock="166">
+    <name>Widget 0752</name>
+    <warehouse>WH-01</warehouse>
+    <price currency="USD">461.02</price>
+    <updated>2026-03-15</updated>
+  </item>
+  <item id="00519" sku="SKU-034-00519" stock="203">
+    <name>Widget 0765</name>
+    <warehouse>WH-02</warehouse>
+    <price currency="USD">461.91</price>
+    <updated>2026-04-16</updated>
+  </item>
+  <item id="00520" sku="SKU-035-00520" stock="240">
+    <name>Widget 0778</name>
+    <warehouse>WH-03</warehouse>
+    <price currency="USD">462.80</price>
+    <updated>2026-05-17</updated>
+  </item>
+  <item id="00521" sku="SKU-036-00521" stock="277">
+    <name>Widget 0791</name>
+    <warehouse>WH-04</warehouse>
+    <price currency="USD">463.69</price>
+    <updated>2026-06-18</updated>
+  </item>
+  <item id="00522" sku="SKU-037-00522" stock="314">
+    <name>Widget 0804</name>
+    <warehouse>WH-05</warehouse>
+    <price currency="USD">464.58</price>
+    <updated>2026-01-19</updated>
+  </item>
+  <item id="00523" sku="SKU-038-00523" stock="351">
+    <name>Widget 0817</name>
+    <warehouse>WH-06</warehouse>
+    <price currency="USD">465.47</price>
+    <updated>2026-02-20</updated>
+  </item>
+  <item id="00524" sku="SKU-039-00524" stock="388">
+    <name>Widget 0830</name>
+    <warehouse>WH-07</warehouse>
+    <price currency="USD">466.36</price>
+    <updated>2026-03-21</updated>
+  </item>
+  <item id="00525" sku="SKU-040-00525" stock="425">
+    <name>Widget 0843</name>
+    <warehouse>WH-08</warehouse>
+    <price currency="USD">467.25</price>
+    <updated>2026-04-22</updated>
+  </item>
+  <item id="00526" sku="SKU-041-00526" stock="462">
+    <name>Widget 0856</name>
+    <warehouse>WH-09</warehouse>
+    <price currency="USD">468.14</price>
+    <updated>2026-05-23</updated>
+  </item>
+  <item id="00527" sku="SKU-042-00527" stock="499">
+    <name>Widget 0869</name>
+    <warehouse>WH-10</warehouse>
+    <price currency="USD">469.03</price>
+    <updated>2026-06-24</updated>
+  </item>
+  <item id="00528" sku="SKU-043-00528" stock="36">
+    <name>Widget 0882</name>
+    <warehouse>WH-00</warehouse>
+    <price currency="USD">469.92</price>
+    <updated>2026-01-25</updated>
+  </item>
+  <item id="00529" sku="SKU-044-00529" stock="73">
+    <name>Widget 0895</name>
+    <warehouse>WH-01</warehouse>
+    <price currency="USD">470.81</price>
+    <updated>2026-02-26</updated>
+  </item>
+  <item id="00530" sku="SKU-045-00530" stock="110">
+    <name>Widget 0908</name>
+    <warehouse>WH-02</warehouse>
+    <price currency="USD">471.70</price>
+    <updated>2026-03-27</updated>
+  </item>
+  <item id="00531" sku="SKU-046-00531" stock="147">
+    <name>Widget 0921</name>
+    <warehouse>WH-03</warehouse>
+    <price currency="USD">472.59</price>
+    <updated>2026-04-28</updated>
+  </item>
+  <item id="00532" sku="SKU-047-00532" stock="184">
+    <name>Widget 0934</name>
+    <warehouse>WH-04</warehouse>
+    <price currency="USD">473.48</price>
+    <updated>2026-05-01</updated>
+  </item>
+  <item id="00533" sku="SKU-048-00533" stock="221">
+    <name>Widget 0947</name>
+    <warehouse>WH-05</warehouse>
+    <price currency="USD">474.37</price>
+    <updated>2026-06-02</updated>
+  </item>
+  <item id="00534" sku="SKU-049-00534" stock="258">
+    <name>Widget 0960</name>
+    <warehouse>WH-06</warehouse>
+    <price currency="USD">475.26</price>
+    <updated>2026-01-03</updated>
+  </item>
+  <item id="00535" sku="SKU-050-00535" stock="295">
+    <name>Widget 0973</name>
+    <warehouse>WH-07</warehouse>
+    <price currency="USD">476.15</price>
+    <updated>2026-02-04</updated>
+  </item>
+  <item id="00536" sku="SKU-051-00536" stock="332">
+    <name>Widget 0986</name>
+    <warehouse>WH-08</warehouse>
+    <price currency="USD">477.04</price>
+    <updated>2026-03-05</updated>
+  </item>
+  <item id="00537" sku="SKU-052-00537" stock="369">
+    <name>Widget 0002</name>
+    <warehouse>WH-09</warehouse>
+    <price currency="USD">477.93</price>
+    <updated>2026-04-06</updated>
+  </item>
+  <item id="00538" sku="SKU-053-00538" stock="406">
+    <name>Widget 0015</name>
+    <warehouse>WH-10</warehouse>
+    <price currency="USD">478.82</price>
+    <updated>2026-05-07</updated>
+  </item>
+  <item id="00539" sku="SKU-054-00539" stock="443">
+    <name>Widget 0028</name>
+    <warehouse>WH-00</warehouse>
+    <price currency="USD">479.71</price>
+    <updated>2026-06-08</updated>
+  </item>
+  <item id="00540" sku="SKU-055-00540" stock="480">
+    <name>Widget 0041</name>
+    <warehouse>WH-01</warehouse>
+    <price currency="USD">480.60</price>
+    <updated>2026-01-09</updated>
+  </item>
+  <item id="00541" sku="SKU-056-00541" stock="17">
+    <name>Widget 0054</name>
+    <warehouse>WH-02</warehouse>
+    <price currency="USD">481.49</price>
+    <updated>2026-02-10</updated>
+  </item>
+  <item id="00542" sku="SKU-057-00542" stock="54">
+    <name>Widget 0067</name>
+    <warehouse>WH-03</warehouse>
+    <price currency="USD">482.38</price>
+    <updated>2026-03-11</updated>
+  </item>
+  <item id="00543" sku="SKU-058-00543" stock="91">
+    <name>Widget 0080</name>
+    <warehouse>WH-04</warehouse>
+    <price currency="USD">483.27</price>
+    <updated>2026-04-12</updated>
+  </item>
+  <item id="00544" sku="SKU-059-00544" stock="128">
+    <name>Widget 0093</name>
+    <warehouse>WH-05</warehouse>
+    <price currency="USD">484.16</price>
+    <updated>2026-05-13</updated>
+  </item>
+  <item id="00545" sku="SKU-060-00545" stock="165">
+    <name>Widget 0106</name>
+    <warehouse>WH-06</warehouse>
+    <price currency="USD">485.05</price>
+    <updated>2026-06-14</updated>
+  </item>
+  <item id="00546" sku="SKU-061-00546" stock="202">
+    <name>Widget 0119</name>
+    <warehouse>WH-07</warehouse>
+    <price currency="USD">485.94</price>
+    <updated>2026-01-15</updated>
+  </item>
+  <item id="00547" sku="SKU-062-00547" stock="239">
+    <name>Widget 0132</name>
+    <warehouse>WH-08</warehouse>
+    <price currency="USD">486.83</price>
+    <updated>2026-02-16</updated>
+  </item>
+  <item id="00548" sku="SKU-063-00548" stock="276">
+    <name>Widget 0145</name>
+    <warehouse>WH-09</warehouse>
+    <price currency="USD">487.72</price>
+    <updated>2026-03-17</updated>
+  </item>
+  <item id="00549" sku="SKU-064-00549" stock="313">
+    <name>Widget 0158</name>
+    <warehouse>WH-10</warehouse>
+    <price currency="USD">488.61</price>
+    <updated>2026-04-18</updated>
+  </item>
+  <item id="00550" sku="SKU-065-00550" stock="350">
+    <name>Widget 0171</name>
+    <warehouse>WH-00</warehouse>
+    <price currency="USD">489.50</price>
+    <updated>2026-05-19</updated>
+  </item>
+  <item id="00551" sku="SKU-066-00551" stock="387">
+    <name>Widget 0184</name>
+    <warehouse>WH-01</warehouse>
+    <price currency="USD">490.39</price>
+    <updated>2026-06-20</updated>
+  </item>
+  <item id="00552" sku="SKU-067-00552" stock="424">
+    <name>Widget 0197</name>
+    <warehouse>WH-02</warehouse>
+    <price currency="USD">491.28</price>
+    <updated>2026-01-21</updated>
+  </item>
+  <item id="00553" sku="SKU-068-00553" stock="461">
+    <name>Widget 0210</name>
+    <warehouse>WH-03</warehouse>
+    <price currency="USD">492.17</price>
+    <updated>2026-02-22</updated>
+  </item>
+  <item id="00554" sku="SKU-069-00554" stock="498">
+    <name>Widget 0223</name>
+    <warehouse>WH-04</warehouse>
+    <price currency="USD">493.06</price>
+    <updated>2026-03-23</updated>
+  </item>
+  <item id="00555" sku="SKU-070-00555" stock="35">
+    <name>Widget 0236</name>
+    <warehouse>WH-05</warehouse>
+    <price currency="USD">493.95</price>
+    <updated>2026-04-24</updated>
+  </item>
+  <item id="00556" sku="SKU-071-00556" stock="72">
+    <name>Widget 0249</name>
+    <warehouse>WH-06</warehouse>
+    <price currency="USD">494.84</price>
+    <updated>2026-05-25</updated>
+  </item>
+  <item id="00557" sku="SKU-072-00557" stock="109">
+    <name>Widget 0262</name>
+    <warehouse>WH-07</warehouse>
+    <price currency="USD">495.73</price>
+    <updated>2026-06-26</updated>
+  </item>
+  <item id="00558" sku="SKU-073-00558" stock="146">
+    <name>Widget 0275</name>
+    <warehouse>WH-08</warehouse>
+    <price currency="USD">496.62</price>
+    <updated>2026-01-27</updated>
+  </item>
+  <item id="00559" sku="SKU-074-00559" stock="183">
+    <name>Widget 0288</name>
+    <warehouse>WH-09</warehouse>
+    <price currency="USD">497.51</price>
+    <updated>2026-02-28</updated>
+  </item>
+  <item id="00560" sku="SKU-075-00560" stock="220">
+    <name>Widget 0301</name>
+    <warehouse>WH-10</warehouse>
+    <price currency="USD">498.40</price>
+    <updated>2026-03-01</updated>
+  </item>
+  <item id="00561" sku="SKU-076-00561" stock="257">
+    <name>Widget 0314</name>
+    <warehouse>WH-00</warehouse>
+    <price currency="USD">499.29</price>
+    <updated>2026-04-02</updated>
+  </item>
+  <item id="00562" sku="SKU-077-00562" stock="294">
+    <name>Widget 0327</name>
+    <warehouse>WH-01</warehouse>
+    <price currency="USD">500.18</price>
+    <updated>2026-05-03</updated>
+  </item>
+  <item id="00563" sku="SKU-078-00563" stock="331">
+    <name>Widget 0340</name>
+    <warehouse>WH-02</warehouse>
+    <price currency="USD">501.07</price>
+    <updated>2026-06-04</updated>
+  </item>
+  <item id="00564" sku="SKU-079-00564" stock="368">
+    <name>Widget 0353</name>
+    <warehouse>WH-03</warehouse>
+    <price currency="USD">501.96</price>
+    <updated>2026-01-05</updated>
+  </item>
+  <item id="00565" sku="SKU-080-00565" stock="405">
+    <name>Widget 0366</name>
+    <warehouse>WH-04</warehouse>
+    <price currency="USD">502.85</price>
+    <updated>2026-02-06</updated>
+  </item>
+  <item id="00566" sku="SKU-081-00566" stock="442">
+    <name>Widget 0379</name>
+    <warehouse>WH-05</warehouse>
+    <price currency="USD">503.74</price>
+    <updated>2026-03-07</updated>
+  </item>
+  <item id="00567" sku="SKU-082-00567" stock="479">
+    <name>Widget 0392</name>
+    <warehouse>WH-06</warehouse>
+    <price currency="USD">504.63</price>
+    <updated>2026-04-08</updated>
+  </item>
+  <item id="00568" sku="SKU-083-00568" stock="16">
+    <name>Widget 0405</name>
+    <warehouse>WH-07</warehouse>
+    <price currency="USD">505.52</price>
+    <updated>2026-05-09</updated>
+  </item>
+  <item id="00569" sku="SKU-084-00569" stock="53">
+    <name>Widget 0418</name>
+    <warehouse>WH-08</warehouse>
+    <price currency="USD">506.41</price>
+    <updated>2026-06-10</updated>
+  </item>
+  <item id="00570" sku="SKU-085-00570" stock="90">
+    <name>Widget 0431</name>
+    <warehouse>WH-09</warehouse>
+    <price currency="USD">507.30</price>
+    <updated>2026-01-11</updated>
+  </item>
+  <item id="00571" sku="SKU-086-00571" stock="127">
+    <name>Widget 0444</name>
+    <warehouse>WH-10</warehouse>
+    <price currency="USD">508.19</price>
+    <updated>2026-02-12</updated>
+  </item>
+  <item id="00572" sku="SKU-087-00572" stock="164">
+    <name>Widget 0457</name>
+    <warehouse>WH-00</warehouse>
+    <price currency="USD">509.08</price>
+    <updated>2026-03-13</updated>
+  </item>
+  <item id="00573" sku="SKU-088-00573" stock="201">
+    <name>Widget 0470</name>
+    <warehouse>WH-01</warehouse>
+    <price currency="USD">509.97</price>
+    <updated>2026-04-14</updated>
+  </item>
+  <item id="00574" sku="SKU-089-00574" stock="238">
+    <name>Widget 0483</name>
+    <warehouse>WH-02</warehouse>
+    <price currency="USD">510.86</price>
+    <updated>2026-05-15</updated>
+  </item>
+  <item id="00575" sku="SKU-090-00575" stock="275">
+    <name>Widget 0496</name>
+    <warehouse>WH-03</warehouse>
+    <price currency="USD">511.75</price>
+    <updated>2026-06-16</updated>
+  </item>
+  <item id="00576" sku="SKU-091-00576" stock="312">
+    <name>Widget 0509</name>
+    <warehouse>WH-04</warehouse>
+    <price currency="USD">512.64</price>
+    <updated>2026-01-17</updated>
+  </item>
+  <item id="00577" sku="SKU-092-00577" stock="349">
+    <name>Widget 0522</name>
+    <warehouse>WH-05</warehouse>
+    <price currency="USD">513.53</price>
+    <updated>2026-02-18</updated>
+  </item>
+  <item id="00578" sku="SKU-093-00578" stock="386">
+    <name>Widget 0535</name>
+    <warehouse>WH-06</warehouse>
+    <price currency="USD">514.42</price>
+    <updated>2026-03-19</updated>
+  </item>
+  <item id="00579" sku="SKU-094-00579" stock="423">
+    <name>Widget 0548</name>
+    <warehouse>WH-07</warehouse>
+    <price currency="USD">515.31</price>
+    <updated>2026-04-20</updated>
+  </item>
+  <item id="00580" sku="SKU-095-00580" stock="460">
+    <name>Widget 0561</name>
+    <warehouse>WH-08</warehouse>
+    <price currency="USD">516.20</price>
+    <updated>2026-05-21</updated>
+  </item>
+  <item id="00581" sku="SKU-096-00581" stock="497">
+    <name>Widget 0574</name>
+    <warehouse>WH-09</warehouse>
+    <price currency="USD">517.09</price>
+    <updated>2026-06-22</updated>
+  </item>
+  <item id="00582" sku="SKU-000-00582" stock="34">
+    <name>Widget 0587</name>
+    <warehouse>WH-10</warehouse>
+    <price currency="USD">517.98</price>
+    <updated>2026-01-23</updated>
+  </item>
+  <item id="00583" sku="SKU-001-00583" stock="71">
+    <name>Widget 0600</name>
+    <warehouse>WH-00</warehouse>
+    <price currency="USD">518.87</price>
+    <updated>2026-02-24</updated>
+  </item>
+  <item id="00584" sku="SKU-002-00584" stock="108">
+    <name>Widget 0613</name>
+    <warehouse>WH-01</warehouse>
+    <price currency="USD">519.76</price>
+    <updated>2026-03-25</updated>
+  </item>
+  <item id="00585" sku="SKU-003-00585" stock="145">
+    <name>Widget 0626</name>
+    <warehouse>WH-02</warehouse>
+    <price currency="USD">520.65</price>
+    <updated>2026-04-26</updated>
+  </item>
+  <item id="00586" sku="SKU-004-00586" stock="182">
+    <name>Widget 0639</name>
+    <warehouse>WH-03</warehouse>
+    <price currency="USD">521.54</price>
+    <updated>2026-05-27</updated>
+  </item>
+  <item id="00587" sku="SKU-005-00587" stock="219">
+    <name>Widget 0652</name>
+    <warehouse>WH-04</warehouse>
+    <price currency="USD">522.43</price>
+    <updated>2026-06-28</updated>
+  </item>
+  <item id="00588" sku="SKU-006-00588" stock="256">
+    <name>Widget 0665</name>
+    <warehouse>WH-05</warehouse>
+    <price currency="USD">523.32</price>
+    <updated>2026-01-01</updated>
+  </item>
+  <item id="00589" sku="SKU-007-00589" stock="293">
+    <name>Widget 0678</name>
+    <warehouse>WH-06</warehouse>
+    <price currency="USD">524.21</price>
+    <updated>2026-02-02</updated>
+  </item>
+  <item id="00590" sku="SKU-008-00590" stock="330">
+    <name>Widget 0691</name>
+    <warehouse>WH-07</warehouse>
+    <price currency="USD">525.10</price>
+    <updated>2026-03-03</updated>
+  </item>
+  <item id="00591" sku="SKU-009-00591" stock="367">
+    <name>Widget 0704</name>
+    <warehouse>WH-08</warehouse>
+    <price currency="USD">525.99</price>
+    <updated>2026-04-04</updated>
+  </item>
+  <item id="00592" sku="SKU-010-00592" stock="404">
+    <name>Widget 0717</name>
+    <warehouse>WH-09</warehouse>
+    <price currency="USD">526.88</price>
+    <updated>2026-05-05</updated>
+  </item>
+  <item id="00593" sku="SKU-011-00593" stock="441">
+    <name>Widget 0730</name>
+    <warehouse>WH-10</warehouse>
+    <price currency="USD">527.77</price>
+    <updated>2026-06-06</updated>
+  </item>
+  <item id="00594" sku="SKU-012-00594" stock="478">
+    <name>Widget 0743</name>
+    <warehouse>WH-00</warehouse>
+    <price currency="USD">528.66</price>
+    <updated>2026-01-07</updated>
+  </item>
+  <item id="00595" sku="SKU-013-00595" stock="15">
+    <name>Widget 0756</name>
+    <warehouse>WH-01</warehouse>
+    <price currency="USD">529.55</price>
+    <updated>2026-02-08</updated>
+  </item>
+  <item id="00596" sku="SKU-014-00596" stock="52">
+    <name>Widget 0769</name>
+    <warehouse>WH-02</warehouse>
+    <price currency="USD">530.44</price>
+    <updated>2026-03-09</updated>
+  </item>
+  <item id="00597" sku="SKU-015-00597" stock="89">
+    <name>Widget 0782</name>
+    <warehouse>WH-03</warehouse>
+    <price currency="USD">531.33</price>
+    <updated>2026-04-10</updated>
+  </item>
+  <item id="00598" sku="SKU-016-00598" stock="126">
+    <name>Widget 0795</name>
+    <warehouse>WH-04</warehouse>
+    <price currency="USD">532.22</price>
+    <updated>2026-05-11</updated>
+  </item>
+  <item id="00599" sku="SKU-017-00599" stock="163">
+    <name>Widget 0808</name>
+    <warehouse>WH-05</warehouse>
+    <price currency="USD">533.11</price>
+    <updated>2026-06-12</updated>
+  </item>
+  <item id="00600" sku="SKU-018-00600" stock="200">
+    <name>Widget 0821</name>
+    <warehouse>WH-06</warehouse>
+    <price currency="USD">534.00</price>
+    <updated>2026-01-13</updated>
+  </item>
+  <item id="00601" sku="SKU-019-00601" stock="237">
+    <name>Widget 0834</name>
+    <warehouse>WH-07</warehouse>
+    <price currency="USD">534.89</price>
+    <updated>2026-02-14</updated>
+  </item>
+  <item id="00602" sku="SKU-020-00602" stock="274">
+    <name>Widget 0847</name>
+    <warehouse>WH-08</warehouse>
+    <price currency="USD">535.78</price>
+    <updated>2026-03-15</updated>
+  </item>
+  <item id="00603" sku="SKU-021-00603" stock="311">
+    <name>Widget 0860</name>
+    <warehouse>WH-09</warehouse>
+    <price currency="USD">536.67</price>
+    <updated>2026-04-16</updated>
+  </item>
+  <item id="00604" sku="SKU-022-00604" stock="348">
+    <name>Widget 0873</name>
+    <warehouse>WH-10</warehouse>
+    <price currency="USD">537.56</price>
+    <updated>2026-05-17</updated>
+  </item>
+  <item id="00605" sku="SKU-023-00605" stock="385">
+    <name>Widget 0886</name>
+    <warehouse>WH-00</warehouse>
+    <price currency="USD">538.45</price>
+    <updated>2026-06-18</updated>
+  </item>
+  <item id="00606" sku="SKU-024-00606" stock="422">
+    <name>Widget 0899</name>
+    <warehouse>WH-01</warehouse>
+    <price currency="USD">539.34</price>
+    <updated>2026-01-19</updated>
+  </item>
+  <item id="00607" sku="SKU-025-00607" stock="459">
+    <name>Widget 0912</name>
+    <warehouse>WH-02</warehouse>
+    <price currency="USD">540.23</price>
+    <updated>2026-02-20</updated>
+  </item>
+  <item id="00608" sku="SKU-026-00608" stock="496">
+    <name>Widget 0925</name>
+    <warehouse>WH-03</warehouse>
+    <price currency="USD">541.12</price>
+    <updated>2026-03-21</updated>
+  </item>
+  <item id="00609" sku="SKU-027-00609" stock="33">
+    <name>Widget 0938</name>
+    <warehouse>WH-04</warehouse>
+    <price currency="USD">542.01</price>
+    <updated>2026-04-22</updated>
+  </item>
+  <item id="00610" sku="SKU-028-00610" stock="70">
+    <name>Widget 0951</name>
+    <warehouse>WH-05</warehouse>
+    <price currency="USD">542.90</price>
+    <updated>2026-05-23</updated>
+  </item>
+  <item id="00611" sku="SKU-029-00611" stock="107">
+    <name>Widget 0964</name>
+    <warehouse>WH-06</warehouse>
+    <price currency="USD">543.79</price>
+    <updated>2026-06-24</updated>
+  </item>
+  <item id="00612" sku="SKU-030-00612" stock="144">
+    <name>Widget 0977</name>
+    <warehouse>WH-07</warehouse>
+    <price currency="USD">544.68</price>
+    <updated>2026-01-25</updated>
+  </item>
+  <item id="00613" sku="SKU-031-00613" stock="181">
+    <name>Widget 0990</name>
+    <warehouse>WH-08</warehouse>
+    <price currency="USD">545.57</price>
+    <updated>2026-02-26</updated>
+  </item>
+  <item id="00614" sku="SKU-032-00614" stock="218">
+    <name>Widget 0006</name>
+    <warehouse>WH-09</warehouse>
+    <price currency="USD">546.46</price>
+    <updated>2026-03-27</updated>
+  </item>
+  <item id="00615" sku="SKU-033-00615" stock="255">
+    <name>Widget 0019</name>
+    <warehouse>WH-10</warehouse>
+    <price currency="USD">547.35</price>
+    <updated>2026-04-28</updated>
+  </item>
+  <item id="00616" sku="SKU-034-00616" stock="292">
+    <name>Widget 0032</name>
+    <warehouse>WH-00</warehouse>
+    <price currency="USD">548.24</price>
+    <updated>2026-05-01</updated>
+  </item>
+  <item id="00617" sku="SKU-035-00617" stock="329">
+    <name>Widget 0045</name>
+    <warehouse>WH-01</warehouse>
+    <price currency="USD">549.13</price>
+    <updated>2026-06-02</updated>
+  </item>
+  <item id="00618" sku="SKU-036-00618" stock="366">
+    <name>Widget 0058</name>
+    <warehouse>WH-02</warehouse>
+    <price currency="USD">550.02</price>
+    <updated>2026-01-03</updated>
+  </item>
+  <item id="00619" sku="SKU-037-00619" stock="403">
+    <name>Widget 0071</name>
+    <warehouse>WH-03</warehouse>
+    <price currency="USD">550.91</price>
+    <updated>2026-02-04</updated>
+  </item>
+  <item id="00620" sku="SKU-038-00620" stock="440">
+    <name>Widget 0084</name>
+    <warehouse>WH-04</warehouse>
+    <price currency="USD">551.80</price>
+    <updated>2026-03-05</updated>
+  </item>
+  <item id="00621" sku="SKU-039-00621" stock="477">
+    <name>Widget 0097</name>
+    <warehouse>WH-05</warehouse>
+    <price currency="USD">552.69</price>
+    <updated>2026-04-06</updated>
+  </item>
+  <item id="00622" sku="SKU-040-00622" stock="14">
+    <name>Widget 0110</name>
+    <warehouse>WH-06</warehouse>
+    <price currency="USD">553.58</price>
+    <updated>2026-05-07</updated>
+  </item>
+  <item id="00623" sku="SKU-041-00623" stock="51">
+    <name>Widget 0123</name>
+    <warehouse>WH-07</warehouse>
+    <price currency="USD">554.47</price>
+    <updated>2026-06-08</updated>
+  </item>
+  <item id="00624" sku="SKU-042-00624" stock="88">
+    <name>Widget 0136</name>
+    <warehouse>WH-08</warehouse>
+    <price currency="USD">555.36</price>
+    <updated>2026-01-09</updated>
+  </item>
+  <item id="00625" sku="SKU-043-00625" stock="125">
+    <name>Widget 0149</name>
+    <warehouse>WH-09</warehouse>
+    <price currency="USD">556.25</price>
+    <updated>2026-02-10</updated>
+  </item>
+  <item id="00626" sku="SKU-044-00626" stock="162">
+    <name>Widget 0162</name>
+    <warehouse>WH-10</warehouse>
+    <price currency="USD">557.14</price>
+    <updated>2026-03-11</updated>
+  </item>
+  <item id="00627" sku="SKU-045-00627" stock="199">
+    <name>Widget 0175</name>
+    <warehouse>WH-00</warehouse>
+    <price currency="USD">558.03</price>
+    <updated>2026-04-12</updated>
+  </item>
+  <item id="00628" sku="SKU-046-00628" stock="236">
+    <name>Widget 0188</name>
+    <warehouse>WH-01</warehouse>
+    <price currency="USD">558.92</price>
+    <updated>2026-05-13</updated>
+  </item>
+  <item id="00629" sku="SKU-047-00629" stock="273">
+    <name>Widget 0201</name>
+    <warehouse>WH-02</warehouse>
+    <price currency="USD">559.81</price>
+    <updated>2026-06-14</updated>
+  </item>
+  <item id="00630" sku="SKU-048-00630" stock="310">
+    <name>Widget 0214</name>
+    <warehouse>WH-03</warehouse>
+    <price currency="USD">560.70</price>
+    <updated>2026-01-15</updated>
+  </item>
+  <item id="00631" sku="SKU-049-00631" stock="347">
+    <name>Widget 0227</name>
+    <warehouse>WH-04</warehouse>
+    <price currency="USD">561.59</price>
+    <updated>2026-02-16</updated>
+  </item>
+  <item id="00632" sku="SKU-050-00632" stock="384">
+    <name>Widget 0240</name>
+    <warehouse>WH-05</warehouse>
+    <price currency="USD">562.48</price>
+    <updated>2026-03-17</updated>
+  </item>
+  <item id="00633" sku="SKU-051-00633" stock="421">
+    <name>Widget 0253</name>
+    <warehouse>WH-06</warehouse>
+    <price currency="USD">563.37</price>
+    <updated>2026-04-18</updated>
+  </item>
+  <item id="00634" sku="SKU-052-00634" stock="458">
+    <name>Widget 0266</name>
+    <warehouse>WH-07</warehouse>
+    <price currency="USD">564.26</price>
+    <updated>2026-05-19</updated>
+  </item>
+  <item id="00635" sku="SKU-053-00635" stock="495">
+    <name>Widget 0279</name>
+    <warehouse>WH-08</warehouse>
+    <price currency="USD">565.15</price>
+    <updated>2026-06-20</updated>
+  </item>
+  <item id="00636" sku="SKU-054-00636" stock="32">
+    <name>Widget 0292</name>
+    <warehouse>WH-09</warehouse>
+    <price currency="USD">566.04</price>
+    <updated>2026-01-21</updated>
+  </item>
+  <item id="00637" sku="SKU-055-00637" stock="69">
+    <name>Widget 0305</name>
+    <warehouse>WH-10</warehouse>
+    <price currency="USD">566.93</price>
+    <updated>2026-02-22</updated>
+  </item>
+  <item id="00638" sku="SKU-056-00638" stock="106">
+    <name>Widget 0318</name>
+    <warehouse>WH-00</warehouse>
+    <price currency="USD">567.82</price>
+    <updated>2026-03-23</updated>
+  </item>
+  <item id="00639" sku="SKU-057-00639" stock="143">
+    <name>Widget 0331</name>
+    <warehouse>WH-01</warehouse>
+    <price currency="USD">568.71</price>
+    <updated>2026-04-24</updated>
+  </item>
+  <item id="00640" sku="SKU-058-00640" stock="180">
+    <name>Widget 0344</name>
+    <warehouse>WH-02</warehouse>
+    <price currency="USD">569.60</price>
+    <updated>2026-05-25</updated>
+  </item>
+  <item id="00641" sku="SKU-059-00641" stock="217">
+    <name>Widget 0357</name>
+    <warehouse>WH-03</warehouse>
+    <price currency="USD">570.49</price>
+    <updated>2026-06-26</updated>
+  </item>
+  <item id="00642" sku="SKU-060-00642" stock="254">
+    <name>Widget 0370</name>
+    <warehouse>WH-04</warehouse>
+    <price currency="USD">571.38</price>
+    <updated>2026-01-27</updated>
+  </item>
+  <item id="00643" sku="SKU-061-00643" stock="291">
+    <name>Widget 0383</name>
+    <warehouse>WH-05</warehouse>
+    <price currency="USD">572.27</price>
+    <updated>2026-02-28</updated>
+  </item>
+  <item id="00644" sku="SKU-062-00644" stock="328">
+    <name>Widget 0396</name>
+    <warehouse>WH-06</warehouse>
+    <price currency="USD">573.16</price>
+    <updated>2026-03-01</updated>
+  </item>
+  <item id="00645" sku="SKU-063-00645" stock="365">
+    <name>Widget 0409</name>
+    <warehouse>WH-07</warehouse>
+    <price currency="USD">574.05</price>
+    <updated>2026-04-02</updated>
+  </item>
+  <item id="00646" sku="SKU-064-00646" stock="402">
+    <name>Widget 0422</name>
+    <warehouse>WH-08</warehouse>
+    <price currency="USD">574.94</price>
+    <updated>2026-05-03</updated>
+  </item>
+  <item id="00647" sku="SKU-065-00647" stock="439">
+    <name>Widget 0435</name>
+    <warehouse>WH-09</warehouse>
+    <price currency="USD">575.83</price>
+    <updated>2026-06-04</updated>
+  </item>
+  <item id="00648" sku="SKU-066-00648" stock="476">
+    <name>Widget 0448</name>
+    <warehouse>WH-10</warehouse>
+    <price currency="USD">576.72</price>
+    <updated>2026-01-05</updated>
+  </item>
+  <item id="00649" sku="SKU-067-00649" stock="13">
+    <name>Widget 0461</name>
+    <warehouse>WH-00</warehouse>
+    <price currency="USD">577.61</price>
+    <updated>2026-02-06</updated>
+  </item>
+  <item id="00650" sku="SKU-068-00650" stock="50">
+    <name>Widget 0474</name>
+    <warehouse>WH-01</warehouse>
+    <price currency="USD">578.50</price>
+    <updated>2026-03-07</updated>
+  </item>
+  <item id="00651" sku="SKU-069-00651" stock="87">
+    <name>Widget 0487</name>
+    <warehouse>WH-02</warehouse>
+    <price currency="USD">579.39</price>
+    <updated>2026-04-08</updated>
+  </item>
+  <item id="00652" sku="SKU-070-00652" stock="124">
+    <name>Widget 0500</name>
+    <warehouse>WH-03</warehouse>
+    <price currency="USD">580.28</price>
+    <updated>2026-05-09</updated>
+  </item>
+  <item id="00653" sku="SKU-071-00653" stock="161">
+    <name>Widget 0513</name>
+    <warehouse>WH-04</warehouse>
+    <price currency="USD">581.17</price>
+    <updated>2026-06-10</updated>
+  </item>
+  <item id="00654" sku="SKU-072-00654" stock="198">
+    <name>Widget 0526</name>
+    <warehouse>WH-05</warehouse>
+    <price currency="USD">582.06</price>
+    <updated>2026-01-11</updated>
+  </item>
+  <item id="00655" sku="SKU-073-00655" stock="235">
+    <name>Widget 0539</name>
+    <warehouse>WH-06</warehouse>
+    <price currency="USD">582.95</price>
+    <updated>2026-02-12</updated>
+  </item>
+  <item id="00656" sku="SKU-074-00656" stock="272">
+    <name>Widget 0552</name>
+    <warehouse>WH-07</warehouse>
+    <price currency="USD">583.84</price>
+    <updated>2026-03-13</updated>
+  </item>
+  <item id="00657" sku="SKU-075-00657" stock="309">
+    <name>Widget 0565</name>
+    <warehouse>WH-08</warehouse>
+    <price currency="USD">584.73</price>
+    <updated>2026-04-14</updated>
+  </item>
+  <item id="00658" sku="SKU-076-00658" stock="346">
+    <name>Widget 0578</name>
+    <warehouse>WH-09</warehouse>
+    <price currency="USD">585.62</price>
+    <updated>2026-05-15</updated>
+  </item>
+  <item id="00659" sku="SKU-077-00659" stock="383">
+    <name>Widget 0591</name>
+    <warehouse>WH-10</warehouse>
+    <price currency="USD">586.51</price>
+    <updated>2026-06-16</updated>
+  </item>
+  <item id="00660" sku="SKU-078-00660" stock="420">
+    <name>Widget 0604</name>
+    <warehouse>WH-00</warehouse>
+    <price currency="USD">587.40</price>
+    <updated>2026-01-17</updated>
+  </item>
+  <item id="00661" sku="SKU-079-00661" stock="457">
+    <name>Widget 0617</name>
+    <warehouse>WH-01</warehouse>
+    <price currency="USD">588.29</price>
+    <updated>2026-02-18</updated>
+  </item>
+  <item id="00662" sku="SKU-080-00662" stock="494">
+    <name>Widget 0630</name>
+    <warehouse>WH-02</warehouse>
+    <price currency="USD">589.18</price>
+    <updated>2026-03-19</updated>
+  </item>
+  <item id="00663" sku="SKU-081-00663" stock="31">
+    <name>Widget 0643</name>
+    <warehouse>WH-03</warehouse>
+    <price currency="USD">590.07</price>
+    <updated>2026-04-20</updated>
+  </item>
+  <item id="00664" sku="SKU-082-00664" stock="68">
+    <name>Widget 0656</name>
+    <warehouse>WH-04</warehouse>
+    <price currency="USD">590.96</price>
+    <updated>2026-05-21</updated>
+  </item>
+  <item id="00665" sku="SKU-083-00665" stock="105">
+    <name>Widget 0669</name>
+    <warehouse>WH-05</warehouse>
+    <price currency="USD">591.85</price>
+    <updated>2026-06-22</updated>
+  </item>
+  <item id="00666" sku="SKU-084-00666" stock="142">
+    <name>Widget 0682</name>
+    <warehouse>WH-06</warehouse>
+    <price currency="USD">592.74</price>
+    <updated>2026-01-23</updated>
+  </item>
+  <item id="00667" sku="SKU-085-00667" stock="179">
+    <name>Widget 0695</name>
+    <warehouse>WH-07</warehouse>
+    <price currency="USD">593.63</price>
+    <updated>2026-02-24</updated>
+  </item>
+  <item id="00668" sku="SKU-086-00668" stock="216">
+    <name>Widget 0708</name>
+    <warehouse>WH-08</warehouse>
+    <price currency="USD">594.52</price>
+    <updated>2026-03-25</updated>
+  </item>
+  <item id="00669" sku="SKU-087-00669" stock="253">
+    <name>Widget 0721</name>
+    <warehouse>WH-09</warehouse>
+    <price currency="USD">595.41</price>
+    <updated>2026-04-26</updated>
+  </item>
+  <item id="00670" sku="SKU-088-00670" stock="290">
+    <name>Widget 0734</name>
+    <warehouse>WH-10</warehouse>
+    <price currency="USD">596.30</price>
+    <updated>2026-05-27</updated>
+  </item>
+  <item id="00671" sku="SKU-089-00671" stock="327">
+    <name>Widget 0747</name>
+    <warehouse>WH-00</warehouse>
+    <price currency="USD">597.19</price>
+    <updated>2026-06-28</updated>
+  </item>
+  <item id="00672" sku="SKU-090-00672" stock="364">
+    <name>Widget 0760</name>
+    <warehouse>WH-01</warehouse>
+    <price currency="USD">598.08</price>
+    <updated>2026-01-01</updated>
+  </item>
+  <item id="00673" sku="SKU-091-00673" stock="401">
+    <name>Widget 0773</name>
+    <warehouse>WH-02</warehouse>
+    <price currency="USD">598.97</price>
+    <updated>2026-02-02</updated>
+  </item>
+  <item id="00674" sku="SKU-092-00674" stock="438">
+    <name>Widget 0786</name>
+    <warehouse>WH-03</warehouse>
+    <price currency="USD">599.86</price>
+    <updated>2026-03-03</updated>
+  </item>
+  <item id="00675" sku="SKU-093-00675" stock="475">
+    <name>Widget 0799</name>
+    <warehouse>WH-04</warehouse>
+    <price currency="USD">600.75</price>
+    <updated>2026-04-04</updated>
+  </item>
+  <item id="00676" sku="SKU-094-00676" stock="12">
+    <name>Widget 0812</name>
+    <warehouse>WH-05</warehouse>
+    <price currency="USD">601.64</price>
+    <updated>2026-05-05</updated>
+  </item>
+  <item id="00677" sku="SKU-095-00677" stock="49">
+    <name>Widget 0825</name>
+    <warehouse>WH-06</warehouse>
+    <price currency="USD">602.53</price>
+    <updated>2026-06-06</updated>
+  </item>
+  <item id="00678" sku="SKU-096-00678" stock="86">
+    <name>Widget 0838</name>
+    <warehouse>WH-07</warehouse>
+    <price currency="USD">603.42</price>
+    <updated>2026-01-07</updated>
+  </item>
+  <item id="00679" sku="SKU-000-00679" stock="123">
+    <name>Widget 0851</name>
+    <warehouse>WH-08</warehouse>
+    <price currency="USD">604.31</price>
+    <updated>2026-02-08</updated>
+  </item>
+  <item id="00680" sku="SKU-001-00680" stock="160">
+    <name>Widget 0864</name>
+    <warehouse>WH-09</warehouse>
+    <price currency="USD">605.20</price>
+    <updated>2026-03-09</updated>
+  </item>
+  <item id="00681" sku="SKU-002-00681" stock="197">
+    <name>Widget 0877</name>
+    <warehouse>WH-10</warehouse>
+    <price currency="USD">606.09</price>
+    <updated>2026-04-10</updated>
+  </item>
+  <item id="00682" sku="SKU-003-00682" stock="234">
+    <name>Widget 0890</name>
+    <warehouse>WH-00</warehouse>
+    <price currency="USD">606.98</price>
+    <updated>2026-05-11</updated>
+  </item>
+  <item id="00683" sku="SKU-004-00683" stock="271">
+    <name>Widget 0903</name>
+    <warehouse>WH-01</warehouse>
+    <price currency="USD">607.87</price>
+    <updated>2026-06-12</updated>
+  </item>
+  <item id="00684" sku="SKU-005-00684" stock="308">
+    <name>Widget 0916</name>
+    <warehouse>WH-02</warehouse>
+    <price currency="USD">608.76</price>
+    <updated>2026-01-13</updated>
+  </item>
+  <item id="00685" sku="SKU-006-00685" stock="345">
+    <name>Widget 0929</name>
+    <warehouse>WH-03</warehouse>
+    <price currency="USD">609.65</price>
+    <updated>2026-02-14</updated>
+  </item>
+  <item id="00686" sku="SKU-007-00686" stock="382">
+    <name>Widget 0942</name>
+    <warehouse>WH-04</warehouse>
+    <price currency="USD">610.54</price>
+    <updated>2026-03-15</updated>
+  </item>
+  <item id="00687" sku="SKU-008-00687" stock="419">
+    <name>Widget 0955</name>
+    <warehouse>WH-05</warehouse>
+    <price currency="USD">611.43</price>
+    <updated>2026-04-16</updated>
+  </item>
+  <item id="00688" sku="SKU-009-00688" stock="456">
+    <name>Widget 0968</name>
+    <warehouse>WH-06</warehouse>
+    <price currency="USD">612.32</price>
+    <updated>2026-05-17</updated>
+  </item>
+  <item id="00689" sku="SKU-010-00689" stock="493">
+    <name>Widget 0981</name>
+    <warehouse>WH-07</warehouse>
+    <price currency="USD">613.21</price>
+    <updated>2026-06-18</updated>
+  </item>
+  <item id="00690" sku="SKU-011-00690" stock="30">
+    <name>Widget 0994</name>
+    <warehouse>WH-08</warehouse>
+    <price currency="USD">614.10</price>
+    <updated>2026-01-19</updated>
+  </item>
+  <item id="00691" sku="SKU-012-00691" stock="67">
+    <name>Widget 0010</name>
+    <warehouse>WH-09</warehouse>
+    <price currency="USD">614.99</price>
+    <updated>2026-02-20</updated>
+  </item>
+  <item id="00692" sku="SKU-013-00692" stock="104">
+    <name>Widget 0023</name>
+    <warehouse>WH-10</warehouse>
+    <price currency="USD">615.88</price>
+    <updated>2026-03-21</updated>
+  </item>
+  <item id="00693" sku="SKU-014-00693" stock="141">
+    <name>Widget 0036</name>
+    <warehouse>WH-00</warehouse>
+    <price currency="USD">616.77</price>
+    <updated>2026-04-22</updated>
+  </item>
+  <item id="00694" sku="SKU-015-00694" stock="178">
+    <name>Widget 0049</name>
+    <warehouse>WH-01</warehouse>
+    <price currency="USD">617.66</price>
+    <updated>2026-05-23</updated>
+  </item>
+  <item id="00695" sku="SKU-016-00695" stock="215">
+    <name>Widget 0062</name>
+    <warehouse>WH-02</warehouse>
+    <price currency="USD">618.55</price>
+    <updated>2026-06-24</updated>
+  </item>
+  <item id="00696" sku="SKU-017-00696" stock="252">
+    <name>Widget 0075</name>
+    <warehouse>WH-03</warehouse>
+    <price currency="USD">619.44</price>
+    <updated>2026-01-25</updated>
+  </item>
+  <item id="00697" sku="SKU-018-00697" stock="289">
+    <name>Widget 0088</name>
+    <warehouse>WH-04</warehouse>
+    <price currency="USD">620.33</price>
+    <updated>2026-02-26</updated>
+  </item>
+  <item id="00698" sku="SKU-019-00698" stock="326">
+    <name>Widget 0101</name>
+    <warehouse>WH-05</warehouse>
+    <price currency="USD">621.22</price>
+    <updated>2026-03-27</updated>
+  </item>
+  <item id="00699" sku="SKU-020-00699" stock="363">
+    <name>Widget 0114</name>
+    <warehouse>WH-06</warehouse>
+    <price currency="USD">622.11</price>
+    <updated>2026-04-28</updated>
+  </item>
+</inventory>

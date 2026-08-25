@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "compression-codec"
+version = "1.0.0"
+description = "From-scratch pure-Python LZ77 + canonical Huffman codec, benchmarked against gzip and zstd"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+authors = [{ name = "ZuroK" }]
+# The codec library modules (bitstream/huffman/lz77/codec) are stdlib-only;
+# these runtime dependencies belong to the optional CLI application layer.
+dependencies = ["typer>=0.12", "rich>=13"]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8",
+    "hypothesis>=6",
+    "mypy>=1.8",
+    "zstandard",
+]
+
+[project.scripts]
+codec = "cli:main"
+
+[tool.setuptools]
+py-modules = ["bitstream", "huffman", "lz77", "codec", "benchmark", "cli"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.mypy]
+strict = true
+warn_unreachable = true
